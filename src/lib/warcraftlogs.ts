@@ -74,3 +74,27 @@ export async function wclQuery<T = any>(
 }
 
 export const wclApiUrl = API_URL;
+
+/**
+ * Busca várias tabelas de um relatório EM PARALELO (uma consulta por tabela).
+ * Uma consulta com muitas tabelas juntas fica lenta e pode estourar o tempo
+ * limite da Vercel; separadas, o tempo total é o da mais lenta.
+ * specs: { apelido: "dataType: DamageDone, killType: Encounters" } (sem startTime/endTime)
+ */
+export async function wclTables(
+  code: string,
+  end: number,
+  specs: Record<string, string>,
+  revalidate: number,
+): Promise<Record<string, any>> {
+  const entries = await Promise.all(
+    Object.entries(specs).map(async ([alias, args]) => {
+      const q = `query($code:String!,$end:Float!){ reportData { report(code:$code) {
+        t: ${args.startsWith("playerDetails") ? "playerDetails(startTime:0, endTime:$end)" : `table(${args}, startTime:0, endTime:$end)`}
+      } } }`;
+      const d = await wclQuery<any>(q, { code, end }, revalidate);
+      return [alias, d.reportData.report?.t ?? null] as const;
+    }),
+  );
+  return Object.fromEntries(entries);
+}

@@ -1,7 +1,7 @@
 // Relatórios do Warcraft Logs Forever → dados prontos para a área /analise.
 // Só no servidor. Um relatório terminado não muda: fica em cache por 30 dias,
 // então cada relatório gasta pontos da cota uma vez só.
-import { wclQuery, WclError } from "./warcraftlogs";
+import { wclQuery, wclTables, WclError } from "./warcraftlogs";
 import { WCL_REPORT_URL } from "./wcl-labels";
 
 export * from "./wcl-labels";
@@ -114,13 +114,6 @@ const REPORT_META = `query($code:String!){ reportData { report(code:$code) {
   masterData { actors(type:"Player") { id name subType } }
 } } }`;
 
-const REPORT_TABLES = `query($code:String!,$end:Float!){ reportData { report(code:$code) {
-  playerDetails(startTime:0, endTime:$end)
-  damage: table(dataType: DamageDone, startTime:0, endTime:$end)
-  healing: table(dataType: Healing, startTime:0, endTime:$end)
-  taken: table(dataType: DamageTaken, startTime:0, endTime:$end)
-  deaths: table(dataType: Deaths, startTime:0, endTime:$end)
-} } }`;
 
 export async function getGuildReports(limit = 25): Promise<ReportListItem[]> {
   const d = await wclQuery<any>(GUILD_REPORTS, { id: WCL_GUILD_ID, limit }, 600);
@@ -187,8 +180,18 @@ export async function getReportAnalysis(code: string): Promise<ReportAnalysis> {
 
   const end = r.endTime - r.startTime;
   const finished = Date.now() - r.endTime > FINISHED_AFTER_MS;
-  const t = await wclQuery<any>(REPORT_TABLES, { code, end }, finished ? 30 * DAY : 300);
-  const rep = t.reportData.report;
+  const rep = await wclTables(
+    code,
+    end,
+    {
+      playerDetails: "playerDetails",
+      damage: "dataType: DamageDone",
+      healing: "dataType: Healing",
+      taken: "dataType: DamageTaken",
+      deaths: "dataType: Deaths",
+    },
+    finished ? 30 * DAY : 300,
+  );
   const details = rep.playerDetails?.data?.playerDetails ?? rep.playerDetails?.playerDetails ?? {};
 
   // Jogadores (só quem aparece nas lutas)
