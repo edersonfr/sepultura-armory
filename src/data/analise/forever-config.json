@@ -1,0 +1,7093 @@
+{
+ "_source": {
+  "author": "bl4ut0",
+  "basedOn": "Combat Log Analytics original de Sariva",
+  "rpb": "https://docs.google.com/spreadsheets/d/1hlqYGoEOaKzWdQq9mKp5tKme9bjSc9HT_28Rm7vz5xY",
+  "cla": "https://docs.google.com/spreadsheets/d/1iDJkYgGaau7koPjGZk4EITeSXjdKGllp-JW02IakNW8",
+  "version": "0.9.5"
+ },
+ "classes": {
+  "Druid": {
+   "single": [
+    {
+     "name": "Faerie Fire",
+     "ids": [
+      770,
+      778,
+      9749,
+      9907
+     ],
+     "note": "uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      770,
+      778,
+      9749
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Entangling Roots",
+     "ids": [
+      339,
+      1062,
+      5195,
+      5196,
+      9852,
+      9853
+     ],
+     "lowerRankOnly": [
+      339,
+      1062,
+      5195,
+      5196,
+      9852
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Insect Swarm",
+     "ids": [
+      5570,
+      24974,
+      24975,
+      24976,
+      24977
+     ],
+     "lowerRankOnly": [
+      5570,
+      24974,
+      24975,
+      24976
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Moonfire",
+     "ids": [
+      8921,
+      8924,
+      8925,
+      8926,
+      8927,
+      8928,
+      8929,
+      9833,
+      9834,
+      9835
+     ],
+     "lowerRankOnly": [
+      8921,
+      8924,
+      8925,
+      8926,
+      8927,
+      8928,
+      8929,
+      9833,
+      9834
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Starfire",
+     "ids": [
+      2912,
+      8949,
+      8950,
+      8951,
+      9875,
+      9876,
+      25298
+     ],
+     "lowerRankOnly": [
+      2912,
+      8949,
+      8950,
+      8951,
+      9875
+     ],
+     "castTime": 3.5
+    },
+    {
+     "name": "Thorns",
+     "ids": [
+      467,
+      782,
+      1075,
+      8914,
+      9756,
+      9910
+     ],
+     "lowerRankOnly": [
+      467,
+      782,
+      1075,
+      8914,
+      9756
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Wrath",
+     "ids": [
+      5176,
+      5177,
+      5178,
+      5179,
+      5180,
+      6780,
+      8905,
+      9912
+     ],
+     "lowerRankOnly": [
+      5176,
+      5177,
+      5178,
+      5179,
+      5180,
+      6780,
+      8905
+     ],
+     "castTime": 2.0
+    },
+    {
+     "name": "Hibernate",
+     "ids": [
+      2637,
+      18657,
+      18658
+     ],
+     "lowerRankOnly": [
+      2637,
+      18657
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Abolish Poison",
+     "ids": [
+      2893
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Cure Poison",
+     "ids": [
+      8946
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Remove Curse",
+     "ids": [
+      2782
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Gift of the Wild/Mark of the Wild",
+     "ids": [
+      1126,
+      5232,
+      6756,
+      5234,
+      8907,
+      9884,
+      21849,
+      21850,
+      9885
+     ],
+     "lowerRankOnly": [
+      1126,
+      5232,
+      6756,
+      5234,
+      8907,
+      9884,
+      21849
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Healing Touch",
+     "ids": [
+      9889,
+      25297
+     ],
+     "note": "rank 10+11; overheal%",
+     "castTime": 2.5
+    },
+    {
+     "name": "Healing Touch",
+     "ids": [
+      5189,
+      6778,
+      8903,
+      9758,
+      9888
+     ],
+     "note": "rank 5-9; overheal%",
+     "castTime": 2.5
+    },
+    {
+     "name": "Healing Touch",
+     "ids": [
+      5185,
+      5186,
+      5187,
+      5188
+     ],
+     "note": "rank 1-4; overheal%",
+     "castTime": 2.5
+    },
+    {
+     "name": "Regrowth",
+     "ids": [
+      8941,
+      9750,
+      9856,
+      9857,
+      9858
+     ],
+     "note": "rank 5-9; overheal%",
+     "castTime": 2.0
+    },
+    {
+     "name": "Regrowth",
+     "ids": [
+      8940
+     ],
+     "note": "rank 4; overheal%",
+     "castTime": 2.0
+    },
+    {
+     "name": "Regrowth",
+     "ids": [
+      8939
+     ],
+     "note": "rank 3; overheal%",
+     "castTime": 2.0
+    },
+    {
+     "name": "Regrowth",
+     "ids": [
+      8936,
+      8938
+     ],
+     "note": "rank 1+2; overheal%",
+     "castTime": 2.0
+    },
+    {
+     "name": "Rejuvenation",
+     "ids": [
+      9840,
+      9841,
+      25299
+     ],
+     "note": "rank 9-11; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Rejuvenation",
+     "ids": [
+      2091,
+      3627,
+      8910,
+      9839
+     ],
+     "note": "rank 5-8; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Rejuvenation",
+     "ids": [
+      774,
+      1058,
+      1430,
+      2090
+     ],
+     "note": "rank 1-4; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Swiftmend",
+     "ids": [
+      18562
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Melee",
+     "ids": [
+      1
+     ],
+     "note": "excluded from activity",
+     "excludeFromActivity": true,
+     "castTime": 0.0
+    },
+    {
+     "name": "Bear Form",
+     "ids": [
+      5487
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Cat Form",
+     "ids": [
+      768
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Dire Bear Form",
+     "ids": [
+      9634
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Moonkin Form",
+     "ids": [
+      24858
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Bash",
+     "ids": [
+      5211,
+      6798,
+      8983
+     ],
+     "lowerRankOnly": [
+      5211,
+      6798
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Claw",
+     "ids": [
+      1082,
+      3029,
+      5201,
+      9849,
+      9850
+     ],
+     "lowerRankOnly": [
+      1082,
+      3029,
+      5201,
+      9849
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Cower",
+     "ids": [
+      8998,
+      9000,
+      9892
+     ],
+     "lowerRankOnly": [
+      8998,
+      9000
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Demoralizing Roar",
+     "ids": [
+      99,
+      1735,
+      9490,
+      9747,
+      9898
+     ],
+     "lowerRankOnly": [
+      99,
+      1735,
+      9490,
+      9747
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Enrage",
+     "ids": [
+      5229
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Ferocious Bite",
+     "ids": [
+      22568,
+      22827,
+      22828,
+      31018,
+      22829,
+      1328618
+     ],
+     "lowerRankOnly": [
+      22568,
+      22827,
+      22828
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Growl",
+     "ids": [
+      6795
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Maul",
+     "ids": [
+      6807,
+      6808,
+      6809,
+      8972,
+      9745,
+      9880,
+      9881
+     ],
+     "lowerRankOnly": [
+      6807,
+      6808,
+      6809,
+      8972,
+      9745,
+      9880
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Pounce",
+     "ids": [
+      9005,
+      9823,
+      9827
+     ],
+     "lowerRankOnly": [
+      9005,
+      9823
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Prowl",
+     "ids": [
+      5215,
+      6783,
+      9913
+     ],
+     "lowerRankOnly": [
+      5215,
+      6783
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Rake",
+     "ids": [
+      1822,
+      1823,
+      1824,
+      9904
+     ],
+     "lowerRankOnly": [
+      1822,
+      1823,
+      1824
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Ravage",
+     "ids": [
+      6785,
+      6787,
+      9866,
+      9867
+     ],
+     "lowerRankOnly": [
+      6785,
+      6787,
+      9866
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Rip",
+     "ids": [
+      1079,
+      9492,
+      9493,
+      9752,
+      9894,
+      9896
+     ],
+     "lowerRankOnly": [
+      1079,
+      9492,
+      9493,
+      9752,
+      9894
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Shred",
+     "ids": [
+      5221,
+      6800,
+      8992,
+      9829,
+      9830
+     ],
+     "lowerRankOnly": [
+      5221,
+      6800,
+      8992,
+      9829
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Swipe",
+     "ids": [
+      779,
+      780,
+      769,
+      9754,
+      9908
+     ],
+     "lowerRankOnly": [
+      779,
+      780,
+      769,
+      9754
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Tiger's Fury",
+     "ids": [
+      5217,
+      6793,
+      9845,
+      9846
+     ],
+     "lowerRankOnly": [
+      5217,
+      6793,
+      9845
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Lacerate",
+     "ids": [
+      1235826,
+      1235827,
+      1328616,
+      1328617,
+      414644
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Primal Bite",
+     "ids": [
+      1238069,
+      1238070,
+      407995
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Wild Growth",
+     "ids": [
+      1238214,
+      1238215,
+      408120
+     ],
+     "note": "overheal%",
+     "castTime": 2.5
+    },
+    {
+     "name": "Shifting Power",
+     "ids": [
+      1322605
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Elune's Light",
+     "ids": [
+      1259799
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Wild Charge",
+     "ids": [
+      16979,
+      414924
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Barkskin",
+     "ids": [
+      22812
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Nature's Grasp",
+     "ids": [
+      16689,
+      16810,
+      16811,
+      16812,
+      16813,
+      17329
+     ],
+     "lowerRankOnly": [
+      16689,
+      16810,
+      16811,
+      16812,
+      16813
+     ],
+     "castTime": 1.5
+    }
+   ],
+   "aoe": [
+    {
+     "name": "Hurricane",
+     "ids": [
+      16914,
+      17401,
+      17402,
+      1278968
+     ],
+     "lowerRankOnly": [
+      16914,
+      17401
+     ],
+     "castTime": 5.0
+    }
+   ],
+   "cooldowns": [
+    {
+     "name": "Challenging Roar",
+     "ids": [
+      5209
+     ],
+     "cooldown": 600
+    },
+    {
+     "name": "Dash",
+     "ids": [
+      1850,
+      9821
+     ],
+     "lowerRankOnly": [
+      1850
+     ],
+     "cooldown": 300,
+     "activeSeconds": 15
+    },
+    {
+     "name": "Frenzied Regeneration",
+     "ids": [
+      22842,
+      22895,
+      22896
+     ],
+     "cooldown": 180
+    },
+    {
+     "name": "Innervate",
+     "ids": [
+      29166
+     ],
+     "cooldown": 360,
+     "activeSeconds": 20
+    },
+    {
+     "name": "Nature's Swiftness",
+     "ids": [
+      17116
+     ],
+     "cooldown": 180
+    },
+    {
+     "name": "Rebirth",
+     "ids": [
+      20748,
+      20484,
+      20739,
+      20742,
+      20747
+     ],
+     "cooldown": 1800
+    },
+    {
+     "name": "Tranquility",
+     "ids": [
+      9863,
+      9862
+     ],
+     "cooldown": 300
+    }
+   ]
+  },
+  "Hunter": {
+   "single": [
+    {
+     "name": "Aimed Shot",
+     "ids": [
+      19434,
+      20900,
+      20901,
+      20902,
+      20903,
+      20904
+     ],
+     "lowerRankOnly": [
+      19434,
+      20900,
+      20901,
+      20902,
+      20903
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Arcane Shot",
+     "ids": [
+      3044,
+      14281,
+      14282,
+      14283,
+      14284,
+      14285,
+      14286,
+      14287
+     ],
+     "lowerRankOnly": [
+      3044,
+      14281,
+      14282,
+      14283,
+      14284,
+      14285,
+      14286
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Concussive Shot",
+     "ids": [
+      5116
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Distracting Shot",
+     "ids": [
+      20736,
+      14274,
+      15629,
+      15630,
+      15631,
+      15632
+     ],
+     "lowerRankOnly": [
+      14274,
+      15629,
+      15630,
+      15631
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Growl",
+     "ids": [
+      14923,
+      14924,
+      14925,
+      14926,
+      14927
+     ],
+     "lowerRankOnly": [
+      14923,
+      14924,
+      14925,
+      14926
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Mongoose Bite",
+     "ids": [
+      1495,
+      14269,
+      14270,
+      14271
+     ],
+     "lowerRankOnly": [
+      1495,
+      14269,
+      14270
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Raptor Strike",
+     "ids": [
+      2973,
+      14260,
+      14261,
+      14262,
+      14263,
+      14264,
+      14265,
+      14266
+     ],
+     "lowerRankOnly": [
+      2973,
+      14260,
+      14261,
+      14262,
+      14263,
+      14264,
+      14265
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Scorpid Sting",
+     "ids": [
+      3043,
+      14275,
+      14276,
+      14277
+     ],
+     "lowerRankOnly": [
+      3043,
+      14275,
+      14276
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Serpent Sting",
+     "ids": [
+      1978,
+      13549,
+      13550,
+      13551,
+      13552,
+      13553,
+      13554,
+      13555,
+      25295
+     ],
+     "lowerRankOnly": [
+      1978,
+      13549,
+      13550,
+      13551,
+      13552,
+      13553,
+      13554
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Tranquilizing Shot",
+     "ids": [
+      19801
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Viper Sting",
+     "ids": [
+      3034,
+      14279,
+      14280
+     ],
+     "lowerRankOnly": [
+      3034,
+      14279
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Wing Clip",
+     "ids": [
+      2974,
+      14267,
+      14268
+     ],
+     "lowerRankOnly": [
+      2974,
+      14267
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Aspect of the Beast",
+     "ids": [
+      13161,
+      1299446,
+      1299447
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Aspect of the Cheetah",
+     "ids": [
+      5118
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Aspect of the Hawk",
+     "ids": [
+      13165,
+      14318,
+      14319,
+      14320,
+      14321,
+      14322,
+      25296
+     ],
+     "lowerRankOnly": [
+      13165,
+      14318,
+      14319,
+      14320,
+      14321
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Aspect of the Monkey",
+     "ids": [
+      13163
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Aspect of the Pack",
+     "ids": [
+      13159
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Aspect of the Wild",
+     "ids": [
+      20043,
+      20190
+     ],
+     "lowerRankOnly": [
+      20043
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Disengage",
+     "ids": [
+      781,
+      14272,
+      14273
+     ],
+     "lowerRankOnly": [
+      781,
+      14272
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Dismiss Pet",
+     "ids": [
+      2641
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Eagle Eye",
+     "ids": [
+      6197
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Eyes of the Beast",
+     "ids": [
+      1002
+     ],
+     "castTime": 2.0
+    },
+    {
+     "name": "Feign Death",
+     "ids": [
+      5384
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Flare",
+     "ids": [
+      1543
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Hunter's Mark",
+     "ids": [
+      1130,
+      1140,
+      14323,
+      14324,
+      14325
+     ],
+     "note": "uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      1130,
+      1140,
+      14323,
+      14324
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Mend Pet",
+     "ids": [
+      136,
+      3111,
+      3661,
+      3662,
+      13542,
+      13543,
+      13544
+     ],
+     "lowerRankOnly": [
+      136,
+      3111,
+      3661,
+      3662,
+      13542,
+      13543
+     ],
+     "castTime": 2.5
+    },
+    {
+     "name": "Revive Pet",
+     "ids": [
+      982
+     ],
+     "castTime": 10.0
+    },
+    {
+     "name": "Trueshot Aura",
+     "ids": [
+      19506,
+      20905,
+      20906,
+      1299346,
+      1299348
+     ],
+     "lowerRankOnly": [
+      19506,
+      20905
+     ],
+     "castTime": 10.0
+    },
+    {
+     "name": "Auto Shot - doesn't count for activity!",
+     "ids": [
+      75
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Melee",
+     "ids": [
+      1
+     ],
+     "note": "excluded from activity",
+     "excludeFromActivity": true,
+     "castTime": 0.0
+    },
+    {
+     "name": "Sniper Shot",
+     "ids": [
+      1310785,
+      1310786,
+      1310687
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Summon Hawk",
+     "ids": [
+      1293241,
+      1293248,
+      1293525,
+      1293526,
+      1293527,
+      1312637
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Strider Kick",
+     "ids": [
+      1317257
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Expose Prey",
+     "ids": [
+      1310726
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Intimidation",
+     "ids": [
+      19577
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Counterattack",
+     "ids": [
+      19306,
+      20909,
+      20910
+     ],
+     "lowerRankOnly": [
+      19306,
+      20909
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Scatter Shot",
+     "ids": [
+      19503
+     ],
+     "castTime": 1.5
+    }
+   ],
+   "aoe": [
+    {
+     "name": "Multi-Shot",
+     "ids": [
+      2643,
+      14288,
+      14289,
+      14290,
+      25294
+     ],
+     "lowerRankOnly": [
+      14288,
+      14289
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Volley",
+     "ids": [
+      1510,
+      14294,
+      14295
+     ],
+     "lowerRankOnly": [
+      1510,
+      14294
+     ],
+     "castTime": 3.0
+    },
+    {
+     "name": "Explosive Trap",
+     "ids": [
+      13813,
+      14316,
+      14317
+     ],
+     "lowerRankOnly": [
+      13813,
+      14316
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Freezing Trap",
+     "ids": [
+      1499,
+      14310,
+      14311
+     ],
+     "lowerRankOnly": [
+      1499,
+      14310
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Frost Trap",
+     "ids": [
+      13809
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Immolation Trap",
+     "ids": [
+      13795,
+      14302,
+      14303,
+      14304,
+      14305
+     ],
+     "lowerRankOnly": [
+      13795,
+      14302,
+      14303,
+      14304
+     ],
+     "castTime": 1.5
+    }
+   ],
+   "cooldowns": [
+    {
+     "name": "Bestial Wrath",
+     "ids": [
+      19574
+     ],
+     "note": "needs version 1.1.4+ to work!",
+     "cooldown": 120,
+     "activeSeconds": 18
+    },
+    {
+     "name": "Deterrence",
+     "ids": [
+      19263
+     ],
+     "cooldown": 300,
+     "activeSeconds": 10
+    },
+    {
+     "name": "Rapid Fire",
+     "ids": [
+      3045
+     ],
+     "cooldown": 180,
+     "activeSeconds": 15
+    },
+    {
+     "name": "Readiness",
+     "ids": [
+      23989
+     ],
+     "cooldown": 300
+    }
+   ]
+  },
+  "Mage": {
+   "single": [
+    {
+     "name": "Arcane Brilliance/Arcane Intellect",
+     "ids": [
+      1459,
+      1460,
+      1461,
+      10156,
+      23028,
+      10157
+     ],
+     "lowerRankOnly": [
+      1459,
+      1460,
+      1461,
+      10156
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Arcane Missiles",
+     "ids": [
+      25346,
+      10274,
+      7268,
+      7269,
+      7270,
+      8418,
+      8419,
+      10273
+     ],
+     "lowerRankOnly": [
+      7268,
+      7269,
+      7270,
+      8418,
+      8419,
+      10273
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Armor",
+     "ids": [
+      6117,
+      22782,
+      22783,
+      7302,
+      7320,
+      10219,
+      10220,
+      168,
+      7300,
+      7301
+     ],
+     "lowerRankOnly": [
+      6117,
+      22782,
+      7302,
+      7320,
+      10219,
+      168,
+      7300
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Blink",
+     "ids": [
+      1953
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Counterspell",
+     "ids": [
+      2139
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Fire Blast",
+     "ids": [
+      2136,
+      2137,
+      2138,
+      8412,
+      8413,
+      10197,
+      10199
+     ],
+     "lowerRankOnly": [
+      2136,
+      2137,
+      2138,
+      8412,
+      8413,
+      10197
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Fireball",
+     "ids": [
+      133,
+      143,
+      3140,
+      8400,
+      8401,
+      8402,
+      10148,
+      10149,
+      10150,
+      10151,
+      25306,
+      145
+     ],
+     "lowerRankOnly": [
+      133,
+      143,
+      3140,
+      8400,
+      8401,
+      8402,
+      10148,
+      10149,
+      10150,
+      145
+     ],
+     "castTime": 3.0
+    },
+    {
+     "name": "Frostbolt",
+     "ids": [
+      8407,
+      8406,
+      7322,
+      837,
+      205,
+      25304,
+      10181,
+      10180,
+      10179,
+      8408
+     ],
+     "note": "rank 2+; WC uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      8407,
+      8406,
+      7322,
+      837,
+      205,
+      10180,
+      10179,
+      8408
+     ],
+     "castTime": 3.0
+    },
+    {
+     "name": "Frostbolt",
+     "ids": [
+      116
+     ],
+     "note": "rank 1",
+     "castTime": 1.5
+    },
+    {
+     "name": "Ice Block",
+     "ids": [
+      11958
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Mana Shield",
+     "ids": [
+      1463,
+      8494,
+      8495,
+      10191,
+      10192,
+      10193
+     ],
+     "lowerRankOnly": [
+      1463,
+      8494,
+      8495,
+      10191,
+      10192
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Pyroblast",
+     "ids": [
+      12505,
+      12522,
+      12523,
+      18809,
+      11366,
+      12525
+     ],
+     "lowerRankOnly": [
+      12505,
+      12522,
+      12523,
+      11366,
+      12525
+     ],
+     "castTime": 6.0
+    },
+    {
+     "name": "Polymorph",
+     "ids": [
+      118,
+      12824,
+      12825,
+      12826,
+      28271,
+      28272
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Remove Lesser Curse",
+     "ids": [
+      475
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Scorch",
+     "ids": [
+      2948,
+      8444,
+      8445,
+      8446,
+      10205,
+      10206,
+      10207
+     ],
+     "note": "Fire Vuln uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      8444,
+      8445,
+      8446,
+      10205,
+      10206
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Scorch% on targets < 5 stacks",
+     "ids": [
+      99998
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Shoot (wand)",
+     "ids": [
+      5019
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Amplify Magic",
+     "ids": [
+      1008,
+      8455,
+      10169,
+      10170
+     ],
+     "lowerRankOnly": [
+      1008,
+      8455,
+      10169
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Dampen Magic",
+     "ids": [
+      604,
+      8450,
+      8451,
+      10173,
+      10174
+     ],
+     "lowerRankOnly": [
+      604,
+      8450,
+      8451,
+      10173
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Melee!",
+     "ids": [
+      1
+     ],
+     "note": "excluded from activity",
+     "excludeFromActivity": true,
+     "castTime": 0.0
+    },
+    {
+     "name": "Arcane Blast",
+     "ids": [
+      400574,
+      1239696,
+      1239697,
+      1239699,
+      1239700
+     ],
+     "castTime": 2.5
+    },
+    {
+     "name": "Arcane Wrath",
+     "ids": [
+      1326079,
+      1326080,
+      1326081,
+      1326082
+     ],
+     "castTime": 2.0
+    },
+    {
+     "name": "Missile Barrage",
+     "ids": [
+      400588,
+      400589
+     ],
+     "castTime": 2.5
+    },
+    {
+     "name": "Ice Lance",
+     "ids": [
+      1240044,
+      1240046,
+      1240047,
+      1312002
+     ],
+     "lowerRankOnly": [
+      1240044
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Presence of Mind",
+     "ids": [
+      12043
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Ice Barrier",
+     "ids": [
+      11426,
+      13031,
+      13032,
+      13033
+     ],
+     "lowerRankOnly": [
+      11426,
+      13031,
+      13032
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Frostfire Bolt",
+     "ids": [
+      1237312,
+      1237313
+     ],
+     "castTime": 2.5
+    }
+   ],
+   "aoe": [
+    {
+     "name": "Arcane Explosion",
+     "ids": [
+      8437,
+      8438,
+      8439,
+      10201,
+      10202
+     ],
+     "note": "rank 2+",
+     "lowerRankOnly": [
+      8437,
+      8438,
+      8439,
+      10201
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Arcane Explosion",
+     "ids": [
+      1449
+     ],
+     "note": "rank 1",
+     "castTime": 1.5
+    },
+    {
+     "name": "Blast Wave",
+     "ids": [
+      11113,
+      13020,
+      13021,
+      13018,
+      13019
+     ],
+     "lowerRankOnly": [
+      11113,
+      13020,
+      13018,
+      13019
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Blizzard",
+     "ids": [
+      10187,
+      10185,
+      10186,
+      8427,
+      6141,
+      10,
+      1279976
+     ],
+     "note": "doesn't count for ⌀",
+     "lowerRankOnly": [
+      10185,
+      10186,
+      8427,
+      6141
+     ],
+     "castTime": 2.5
+    },
+    {
+     "name": "Cone of Cold",
+     "ids": [
+      120,
+      8492,
+      10159,
+      10160,
+      10161
+     ],
+     "lowerRankOnly": [
+      8492,
+      10159,
+      10160
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Frost Nova",
+     "ids": [
+      122,
+      865,
+      6131,
+      10230
+     ],
+     "lowerRankOnly": [
+      865,
+      6131
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Flamestrike",
+     "ids": [
+      2120,
+      2121,
+      8422,
+      8423,
+      10216,
+      1279985,
+      1314281
+     ],
+     "note": "rank 6",
+     "lowerRankOnly": [
+      2120,
+      2121,
+      8422,
+      8423
+     ],
+     "castTime": 3.0
+    },
+    {
+     "name": "Flamestrike",
+     "ids": [
+      10215
+     ],
+     "note": "rank 5",
+     "castTime": 3.0
+    },
+    {
+     "name": "Greater Cryoblast",
+     "ids": [
+      1302309
+     ],
+     "castTime": 0.5
+    }
+   ],
+   "cooldowns": [
+    {
+     "name": "Innervate",
+     "ids": [
+      29166
+     ],
+     "cooldown": 360,
+     "activeSeconds": 20
+    },
+    {
+     "name": "Power Infusion",
+     "ids": [
+      10060
+     ],
+     "cooldown": 180,
+     "activeSeconds": 15
+    },
+    {
+     "name": "Arcane Power/Combustion",
+     "ids": [
+      12042,
+      11129,
+      28682
+     ],
+     "cooldown": 195
+    },
+    {
+     "name": "Evocation",
+     "ids": [
+      12051
+     ],
+     "cooldown": 480,
+     "activeSeconds": 8
+    },
+    {
+     "name": "Cold Snap",
+     "ids": [
+      12472
+     ],
+     "cooldown": 600
+    }
+   ]
+  },
+  "Paladin": {
+   "single": [
+    {
+     "name": "Cleanse",
+     "ids": [
+      4987
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Holy Shield",
+     "ids": [
+      20925,
+      20927,
+      20928,
+      1239570
+     ],
+     "lowerRankOnly": [
+      20925,
+      20927
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Purify",
+     "ids": [
+      1152
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Sense Undead",
+     "ids": [
+      5502
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Turn Undead",
+     "ids": [
+      2878,
+      5627,
+      10326
+     ],
+     "lowerRankOnly": [
+      2878,
+      5627
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Blessing of Freedom",
+     "ids": [
+      1044
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Blessing of Kings/G. Blessing of Kings",
+     "ids": [
+      20217,
+      25898
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Blessing of Might/G. Blessing of Might",
+     "ids": [
+      19740,
+      19834,
+      19835,
+      19836,
+      19837,
+      19838,
+      25782,
+      25916,
+      25291,
+      19838
+     ],
+     "lowerRankOnly": [
+      19740,
+      19834,
+      19835,
+      19836,
+      19837
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Blessing of Sacrifice",
+     "ids": [
+      6940,
+      20729
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Blessing of Wisdom/G. Blessing of Wisdom",
+     "ids": [
+      19742,
+      19850,
+      19852,
+      19853,
+      19854,
+      25290,
+      25894,
+      25918
+     ],
+     "lowerRankOnly": [
+      19742,
+      19850,
+      19852,
+      19853
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Concentration Aura",
+     "ids": [
+      19476,
+      19746
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Devotion Aura",
+     "ids": [
+      465,
+      10290,
+      643,
+      10291,
+      1032,
+      10292,
+      10293
+     ],
+     "lowerRankOnly": [
+      465,
+      10290,
+      643,
+      10291,
+      1032,
+      10292
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Retribution Aura",
+     "ids": [
+      7294,
+      10298,
+      10299,
+      10300,
+      10301
+     ],
+     "lowerRankOnly": [
+      7294,
+      10298,
+      10299,
+      10300
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Fire Resistance Aura",
+     "ids": [
+      19891,
+      19899,
+      19900
+     ],
+     "lowerRankOnly": [
+      19891,
+      19899
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Frost Resistance Aura",
+     "ids": [
+      19888,
+      19897,
+      19898
+     ],
+     "lowerRankOnly": [
+      19888,
+      19897
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Shadow Resistance Aura",
+     "ids": [
+      19876,
+      19895,
+      19896
+     ],
+     "lowerRankOnly": [
+      19876,
+      19895
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Exorcism",
+     "ids": [
+      879,
+      5614,
+      5615,
+      10312,
+      10313,
+      10314
+     ],
+     "lowerRankOnly": [
+      879,
+      5614,
+      5615,
+      10312,
+      10313
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Hammer of Justice",
+     "ids": [
+      853,
+      5588,
+      5589,
+      10308
+     ],
+     "lowerRankOnly": [
+      853,
+      5588,
+      5589
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Hammer of Wrath",
+     "ids": [
+      24275,
+      24274,
+      24239
+     ],
+     "lowerRankOnly": [
+      24275,
+      24274
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Holy Shock",
+     "ids": [
+      20930,
+      20929,
+      20473,
+      1311604,
+      1311605,
+      1311606
+     ],
+     "note": "overheal%",
+     "lowerRankOnly": [
+      20929,
+      20473,
+      1311604
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Holy Wrath",
+     "ids": [
+      2812,
+      10318
+     ],
+     "lowerRankOnly": [
+      2812
+     ],
+     "castTime": 2.0
+    },
+    {
+     "name": "Judgement",
+     "ids": [
+      20271
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Righteous Fury",
+     "ids": [
+      25780
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Seal of Command",
+     "ids": [
+      20375,
+      20915,
+      20918,
+      20919,
+      20920
+     ],
+     "lowerRankOnly": [
+      20375,
+      20915,
+      20918,
+      20919
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Seal of Justice",
+     "ids": [
+      20164
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Seal of Light",
+     "ids": [
+      20165,
+      20347,
+      20348,
+      20349
+     ],
+     "lowerRankOnly": [
+      20165,
+      20347,
+      20348
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Seal of Righteousness",
+     "ids": [
+      20154,
+      21084,
+      20287,
+      20288,
+      20289,
+      20290,
+      20291,
+      20292,
+      20293
+     ],
+     "lowerRankOnly": [
+      20154,
+      21084,
+      20287,
+      20288,
+      20289,
+      20290,
+      20291,
+      20292
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Seal of the Crusader",
+     "ids": [
+      21082,
+      20162,
+      20305,
+      20306,
+      20307,
+      20308
+     ],
+     "lowerRankOnly": [
+      21082,
+      20162,
+      20305,
+      20306,
+      20307
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Seal of Wisdom",
+     "ids": [
+      20166,
+      20356,
+      20357
+     ],
+     "lowerRankOnly": [
+      20166,
+      20356
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Melee",
+     "ids": [
+      1
+     ],
+     "note": "excluded from activity",
+     "excludeFromActivity": true,
+     "castTime": 0.0
+    },
+    {
+     "name": "Flash of Light",
+     "ids": [
+      19943
+     ],
+     "note": "rank 6; overheal% all ranks",
+     "castTime": 1.5
+    },
+    {
+     "name": "Flash of Light",
+     "ids": [
+      19750,
+      19939,
+      19940,
+      19941,
+      19942
+     ],
+     "note": "rank 1-5",
+     "castTime": 1.5
+    },
+    {
+     "name": "Holy Light",
+     "ids": [
+      25292,
+      10329,
+      10328
+     ],
+     "note": "rank 7-9; overheal% all ranks",
+     "castTime": 2.5
+    },
+    {
+     "name": "Holy Light",
+     "ids": [
+      1026,
+      1042,
+      3472
+     ],
+     "note": "rank 4-6",
+     "castTime": 2.5
+    },
+    {
+     "name": "Holy Light",
+     "ids": [
+      635,
+      639,
+      647
+     ],
+     "note": "rank 1-3",
+     "castTime": 2.5
+    },
+    {
+     "name": "Sanctified Judgement",
+     "ids": [
+      1311077
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Holy Strike",
+     "ids": [
+      680,
+      5569,
+      10332,
+      10333
+     ],
+     "lowerRankOnly": [
+      680,
+      5569,
+      10332
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Light's Vigil",
+     "ids": [
+      1311595,
+      1311590,
+      1310911
+     ],
+     "note": "overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Oath of Light",
+     "ids": [
+      1328548
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Repentance",
+     "ids": [
+      20066
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Seal of Fury",
+     "ids": [
+      1311649,
+      1311656,
+      20422,
+      20423
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Swift Judgement",
+     "ids": [
+      1310994
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Templar's Bulwark",
+     "ids": [
+      1311015
+     ],
+     "castTime": 0.0
+    }
+   ],
+   "aoe": [
+    {
+     "name": "Consecration",
+     "ids": [
+      20116,
+      20922,
+      20923,
+      20924,
+      1280346,
+      1280353,
+      26573
+     ],
+     "lowerRankOnly": [
+      20116,
+      20922,
+      20923,
+      26573
+     ],
+     "castTime": 4.0
+    }
+   ],
+   "cooldowns": [
+    {
+     "name": "Innervate",
+     "ids": [
+      29166
+     ],
+     "cooldown": 360,
+     "activeSeconds": 20
+    },
+    {
+     "name": "Blessing of Protection",
+     "ids": [
+      10278,
+      1022
+     ],
+     "cooldown": 300
+    },
+    {
+     "name": "Divine Favor",
+     "ids": [
+      20216
+     ],
+     "cooldown": 120
+    },
+    {
+     "name": "Divine Intervention",
+     "ids": [
+      19752
+     ],
+     "cooldown": 3600
+    },
+    {
+     "name": "Divine Protection",
+     "ids": [
+      5573
+     ],
+     "cooldown": 300
+    },
+    {
+     "name": "Divine Shield",
+     "ids": [
+      1020,
+      642
+     ],
+     "cooldown": 300
+    },
+    {
+     "name": "Lay on Hands",
+     "ids": [
+      10310
+     ],
+     "cooldown": 3600
+    }
+   ]
+  },
+  "Priest": {
+   "single": [
+    {
+     "name": "Mana Burn",
+     "ids": [
+      8129,
+      8131,
+      10874,
+      10875,
+      10876
+     ],
+     "lowerRankOnly": [
+      8131,
+      10874,
+      10875
+     ],
+     "castTime": 3.0
+    },
+    {
+     "name": "Mind Blast",
+     "ids": [
+      8092,
+      8102,
+      8104,
+      8105,
+      8106,
+      10945,
+      10946,
+      10947
+     ],
+     "lowerRankOnly": [
+      8092,
+      8102,
+      8104,
+      8105,
+      8106,
+      10945,
+      10946
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Mind Flay",
+     "ids": [
+      18807,
+      17314,
+      17313,
+      17312,
+      17311,
+      15407
+     ],
+     "note": "Shadow Vuln uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      17314,
+      17313,
+      17312,
+      17311,
+      15407
+     ],
+     "castTime": 2.25
+    },
+    {
+     "name": "Shadowform",
+     "ids": [
+      15473
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Shadow Word: Pain",
+     "ids": [
+      10894,
+      10893,
+      10892,
+      2767,
+      992,
+      970,
+      594,
+      589
+     ],
+     "note": "uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      10893,
+      10892,
+      2767,
+      992,
+      970,
+      594,
+      589
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Silence",
+     "ids": [
+      15487
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Vampiric Embrace",
+     "ids": [
+      15286
+     ],
+     "note": "uptime%",
+     "uptime": true,
+     "castTime": 1.5
+    },
+    {
+     "name": "Holy Fire",
+     "ids": [
+      14914,
+      15262,
+      15263,
+      15264,
+      15265,
+      15266,
+      15267,
+      15261
+     ],
+     "lowerRankOnly": [
+      14914,
+      15262,
+      15263,
+      15264,
+      15265,
+      15266,
+      15267
+     ],
+     "castTime": 3.5
+    },
+    {
+     "name": "Smite",
+     "ids": [
+      10934,
+      10933,
+      6060,
+      1004,
+      984,
+      598,
+      591,
+      585
+     ],
+     "lowerRankOnly": [
+      10933,
+      6060,
+      1004,
+      984,
+      598,
+      591,
+      585
+     ],
+     "castTime": 2.5
+    },
+    {
+     "name": "Starshards (nightelf only)",
+     "ids": [
+      10797,
+      19296,
+      19299,
+      19302,
+      19303,
+      19304,
+      19305
+     ],
+     "lowerRankOnly": [
+      10797,
+      19296,
+      19299,
+      19302,
+      19303,
+      19304
+     ],
+     "castTime": 3.5
+    },
+    {
+     "name": "Shoot (wand)",
+     "ids": [
+      5019
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Melee!",
+     "ids": [
+      1
+     ],
+     "note": "excluded from activity",
+     "excludeFromActivity": true,
+     "castTime": 0.0
+    },
+    {
+     "name": "Abolish Disease",
+     "ids": [
+      552
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Cure Disease",
+     "ids": [
+      528
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Dispel Magic",
+     "ids": [
+      527,
+      988
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Divine Spirit/Prayer of Spirit",
+     "ids": [
+      14752,
+      14818,
+      14819,
+      27841,
+      27681
+     ],
+     "lowerRankOnly": [
+      14752,
+      14818,
+      14819
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Power Word: Fortitude/Prayer of Fortitude",
+     "ids": [
+      1243,
+      1244,
+      1245,
+      2791,
+      10937,
+      10938,
+      21562,
+      21564
+     ],
+     "lowerRankOnly": [
+      1243,
+      1244,
+      1245,
+      2791,
+      10937,
+      21562
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Shadow Protection/Prayer of Shadow Protection",
+     "ids": [
+      976,
+      10957,
+      27683,
+      10958
+     ],
+     "lowerRankOnly": [
+      976,
+      10957
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Inner Fire",
+     "ids": [
+      588,
+      7128,
+      602,
+      1006,
+      10951,
+      10952
+     ],
+     "lowerRankOnly": [
+      588,
+      7128,
+      602,
+      1006,
+      10951
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Fade",
+     "ids": [
+      586,
+      9578,
+      9579,
+      9592,
+      10941,
+      10942
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Mind Control",
+     "ids": [
+      605,
+      10911,
+      10912
+     ],
+     "lowerRankOnly": [
+      605,
+      10911
+     ],
+     "castTime": 6.0
+    },
+    {
+     "name": "Levitate",
+     "ids": [
+      1706
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Mind Soothe",
+     "ids": [
+      453,
+      8192,
+      10953
+     ],
+     "lowerRankOnly": [
+      453,
+      8192
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Psychic Scream",
+     "ids": [
+      8122,
+      8124,
+      10888,
+      10890
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Shackle Undead",
+     "ids": [
+      9484,
+      9485,
+      10955
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Flash Heal",
+     "ids": [
+      10917
+     ],
+     "note": "rank 7; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Flash Heal",
+     "ids": [
+      10916
+     ],
+     "note": "rank 6; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Flash Heal",
+     "ids": [
+      10915
+     ],
+     "note": "rank 5; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Flash Heal",
+     "ids": [
+      9474
+     ],
+     "note": "rank 4; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Flash Heal",
+     "ids": [
+      9473
+     ],
+     "note": "rank 3; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Flash Heal",
+     "ids": [
+      9472
+     ],
+     "note": "rank 2; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Flash Heal",
+     "ids": [
+      2061
+     ],
+     "note": "rank 1; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Greater Heal",
+     "ids": [
+      10965
+     ],
+     "note": "rank 4; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Greater Heal",
+     "ids": [
+      10964
+     ],
+     "note": "rank 3; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Greater Heal",
+     "ids": [
+      10963
+     ],
+     "note": "rank 2; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Greater Heal",
+     "ids": [
+      2060
+     ],
+     "note": "rank 1; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Heal",
+     "ids": [
+      6064
+     ],
+     "note": "rank 4; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Heal",
+     "ids": [
+      6063
+     ],
+     "note": "rank 3; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Heal",
+     "ids": [
+      2055
+     ],
+     "note": "rank 2; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Heal",
+     "ids": [
+      2054
+     ],
+     "note": "rank 1; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Lesser Heal",
+     "ids": [
+      2050,
+      2052,
+      2053
+     ],
+     "note": "overheal%",
+     "castTime": 2.5
+    },
+    {
+     "name": "Power Word: Shield",
+     "ids": [
+      17,
+      592,
+      600,
+      3747,
+      6065,
+      6066,
+      10898,
+      10899,
+      10900,
+      10901
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Renew",
+     "ids": [
+      10929
+     ],
+     "note": "rank 9; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Renew",
+     "ids": [
+      6078,
+      10927,
+      10928
+     ],
+     "note": "rank 6-8; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Renew",
+     "ids": [
+      139,
+      6074,
+      6075,
+      6076,
+      6077
+     ],
+     "note": "rank 1-5; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Penance",
+     "ids": [
+      402284,
+      402289,
+      1240724,
+      1240730,
+      1316991,
+      1316993
+     ],
+     "note": "overheal%",
+     "castTime": 2.0
+    },
+    {
+     "name": "Prayer of Mending",
+     "ids": [
+      1240826,
+      1240827,
+      1240849,
+      401859,
+      401877
+     ],
+     "note": "overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Shadow Word: Death",
+     "ids": [
+      1309595,
+      1309633,
+      1309635,
+      1309636
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Divine Grace",
+     "ids": [
+      1277377,
+      1277378
+     ],
+     "note": "overheal%",
+     "lowerRankOnly": [
+      1277377
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Contingency Plan",
+     "ids": [
+      1277639,
+      1277640
+     ],
+     "note": "overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Feedback (human only)",
+     "ids": [
+      13896,
+      19271,
+      19273,
+      19274,
+      19275
+     ],
+     "lowerRankOnly": [
+      13896,
+      19271,
+      19273,
+      19274
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Dark Sacrifice",
+     "ids": [
+      1277326,
+      1277327,
+      1277328
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Hex of Weakness",
+     "ids": [
+      19285
+     ],
+     "castTime": 1.5
+    }
+   ],
+   "aoe": [
+    {
+     "name": "Holy Nova",
+     "ids": [
+      15237,
+      15430,
+      15431,
+      27799,
+      27800,
+      27801
+     ],
+     "note": "all ranks; overheal%",
+     "lowerRankOnly": [
+      15237,
+      15430,
+      15431,
+      27799,
+      27800
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Holy Nova",
+     "ids": [
+      27800
+     ],
+     "note": "rank 5; overheal%",
+     "castTime": 0.0
+    },
+    {
+     "name": "Holy Nova",
+     "ids": [
+      27799
+     ],
+     "note": "rank 4; overheal%",
+     "castTime": 0.0
+    },
+    {
+     "name": "Holy Nova",
+     "ids": [
+      15431
+     ],
+     "note": "rank 3; overheal%",
+     "castTime": 0.0
+    },
+    {
+     "name": "Holy Nova",
+     "ids": [
+      15430
+     ],
+     "note": "rank 2; overheal%",
+     "castTime": 0.0
+    },
+    {
+     "name": "Holy Nova",
+     "ids": [
+      15237
+     ],
+     "note": "rank 1; overheal%",
+     "castTime": 0.0
+    },
+    {
+     "name": "Prayer of Healing",
+     "ids": [
+      10961
+     ],
+     "note": "rank 4; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Prayer of Healing",
+     "ids": [
+      10960
+     ],
+     "note": "rank 3; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Prayer of Healing",
+     "ids": [
+      996
+     ],
+     "note": "rank 2; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Prayer of Healing",
+     "ids": [
+      596
+     ],
+     "note": "rank 1; overheal%",
+     "castTime": 3.0
+    }
+   ],
+   "cooldowns": [
+    {
+     "name": "Desperate Prayer (dwarf/human only)",
+     "ids": [
+      19243
+     ],
+     "cooldown": 600
+    },
+    {
+     "name": "Devouring Plague (undead only)",
+     "ids": [
+      2944,
+      19276,
+      19277,
+      19278,
+      19279,
+      19280
+     ],
+     "lowerRankOnly": [
+      2944,
+      19276,
+      19277,
+      19278,
+      19279
+     ],
+     "cooldown": 180
+    },
+    {
+     "name": "Innervate",
+     "ids": [
+      29166
+     ],
+     "cooldown": 360,
+     "activeSeconds": 20
+    },
+    {
+     "name": "Inner Focus",
+     "ids": [
+      14751
+     ],
+     "cooldown": 180
+    },
+    {
+     "name": "Power Infusion",
+     "ids": [
+      10060
+     ],
+     "cooldown": 180,
+     "activeSeconds": 15
+    }
+   ]
+  },
+  "Rogue": {
+   "single": [
+    {
+     "name": "Ambush",
+     "ids": [
+      8676,
+      8724,
+      8725,
+      11267,
+      11268,
+      11269
+     ],
+     "lowerRankOnly": [
+      8676,
+      8724,
+      8725,
+      11267,
+      11268
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Backstab",
+     "ids": [
+      53,
+      2589,
+      2590,
+      2591,
+      8721,
+      11279,
+      11280,
+      11281,
+      25300
+     ],
+     "lowerRankOnly": [
+      53,
+      2589,
+      2590,
+      2591,
+      8721,
+      11279,
+      11280,
+      11281
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Cheap Shot",
+     "ids": [
+      1833
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Disarm Trap",
+     "ids": [
+      1842
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Distract",
+     "ids": [
+      1725
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Eviscerate",
+     "ids": [
+      2096,
+      6760,
+      6761,
+      6762,
+      8623,
+      8624,
+      11299,
+      11300,
+      31016
+     ],
+     "lowerRankOnly": [
+      2096,
+      6760,
+      6761,
+      6762,
+      8623,
+      8624,
+      11299
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Expose Armor",
+     "ids": [
+      8647,
+      8649,
+      8650,
+      11197,
+      11198
+     ],
+     "note": "uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      8647,
+      8649,
+      8650,
+      11197
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Feint",
+     "ids": [
+      1966,
+      6768,
+      8637,
+      11303,
+      25302
+     ],
+     "lowerRankOnly": [
+      1966,
+      6768,
+      8637
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Garrote",
+     "ids": [
+      703,
+      8631,
+      8632,
+      8633,
+      11289,
+      11290
+     ],
+     "lowerRankOnly": [
+      703,
+      8631,
+      8632,
+      8633,
+      11289
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Gouge",
+     "ids": [
+      1776,
+      1777,
+      8629,
+      11285,
+      11286
+     ],
+     "lowerRankOnly": [
+      1776,
+      1777,
+      8629,
+      11285
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Hemorrhage",
+     "ids": [
+      16511,
+      17347,
+      17348
+     ],
+     "lowerRankOnly": [
+      17347
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Kick",
+     "ids": [
+      1766,
+      1767,
+      1768,
+      1769
+     ],
+     "lowerRankOnly": [
+      1766,
+      1767,
+      1768
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Kidney Shot",
+     "ids": [
+      408,
+      8643
+     ],
+     "lowerRankOnly": [
+      408
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Rupture",
+     "ids": [
+      1943,
+      8639,
+      8640,
+      11273,
+      11274,
+      11275
+     ],
+     "lowerRankOnly": [
+      1943,
+      8639,
+      8640,
+      11273,
+      11274
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Sinister Strike",
+     "ids": [
+      1752,
+      1757,
+      1758,
+      1759,
+      1760,
+      11293,
+      11294
+     ],
+     "lowerRankOnly": [
+      1752,
+      1757,
+      1758,
+      1759,
+      1760,
+      11293
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Slice and Dice",
+     "ids": [
+      5171,
+      6774
+     ],
+     "note": "uptime total%",
+     "uptime": true,
+     "lowerRankOnly": [
+      5171
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Melee",
+     "ids": [
+      1
+     ],
+     "note": "excluded from activity",
+     "excludeFromActivity": true,
+     "castTime": 0.0
+    },
+    {
+     "name": "Shank",
+     "ids": [
+      1329283,
+      1329549
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Ghostly Strike",
+     "ids": [
+      14278,
+      1329326
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Quick Getaway",
+     "ids": [
+      1310728,
+      1329282
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Cold Blood",
+     "ids": [
+      14177
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Riposte",
+     "ids": [
+      14251
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Sprint",
+     "ids": [
+      2983,
+      8696,
+      11305
+     ],
+     "lowerRankOnly": [
+      2983,
+      8696
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Premeditation",
+     "ids": [
+      14183
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Preparation",
+     "ids": [
+      14185
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Blind",
+     "ids": [
+      2094
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Mutilate",
+     "ids": [
+      1241582,
+      1241584,
+      399956
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Death Mark",
+     "ids": [
+      1325758,
+      1316709,
+      1325757
+     ],
+     "castTime": 1.0
+    }
+   ],
+   "aoe": [
+    {
+     "name": "Blade Flurry",
+     "ids": [
+      13877
+     ],
+     "castTime": 1.0
+    }
+   ],
+   "cooldowns": [
+    {
+     "name": "Adrenaline Rush",
+     "ids": [
+      13750
+     ],
+     "cooldown": 300,
+     "activeSeconds": 15
+    },
+    {
+     "name": "Evasion",
+     "ids": [
+      5277
+     ],
+     "cooldown": 300,
+     "activeSeconds": 15
+    },
+    {
+     "name": "Vanish",
+     "ids": [
+      1857,
+      1856
+     ],
+     "cooldown": 300
+    }
+   ]
+  },
+  "Shaman": {
+   "single": [
+    {
+     "name": "Earth Shock",
+     "ids": [
+      8042,
+      8044,
+      8045,
+      8046,
+      10412,
+      10413,
+      10414
+     ],
+     "lowerRankOnly": [
+      8044,
+      8045,
+      8046,
+      10412,
+      10413
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Flame Shock",
+     "ids": [
+      8050,
+      8052,
+      8053,
+      10447,
+      10448,
+      29228
+     ],
+     "lowerRankOnly": [
+      8052,
+      8053,
+      10447
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Frost Shock",
+     "ids": [
+      8056,
+      8058,
+      10472,
+      10473
+     ],
+     "lowerRankOnly": [
+      8058,
+      10472
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Lightning Bolt",
+     "ids": [
+      403,
+      529,
+      548,
+      915
+     ],
+     "note": "rank 4",
+     "lowerRankOnly": [
+      403,
+      529,
+      548
+     ],
+     "castTime": 2.5
+    },
+    {
+     "name": "Lightning Bolt",
+     "ids": [
+      943,
+      6041,
+      10391,
+      10392,
+      15207,
+      15208
+     ],
+     "note": "rank 10",
+     "lowerRankOnly": [
+      943,
+      6041,
+      10391,
+      10392,
+      15207
+     ],
+     "castTime": 2.5
+    },
+    {
+     "name": "Lightning Shield",
+     "ids": [
+      324,
+      325,
+      905,
+      945,
+      8134,
+      10431,
+      10432
+     ],
+     "lowerRankOnly": [
+      324,
+      325,
+      905,
+      945,
+      8134,
+      10431
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Purge",
+     "ids": [
+      370,
+      8012
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Flametongue Totem",
+     "ids": [
+      8227,
+      8249,
+      10526,
+      16387
+     ],
+     "lowerRankOnly": [
+      8227,
+      8249,
+      10526
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Searing Totem",
+     "ids": [
+      3599,
+      6363,
+      6364,
+      6365,
+      10437,
+      10438
+     ],
+     "lowerRankOnly": [
+      3599,
+      6363,
+      6364,
+      6365,
+      10437
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Cure Disease",
+     "ids": [
+      2870
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Cure Poison",
+     "ids": [
+      526
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Disease Cleansing Totem",
+     "ids": [
+      8170
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Poison Cleansing Totem",
+     "ids": [
+      8166
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Fire Resistance Totem",
+     "ids": [
+      8184,
+      10537,
+      10538
+     ],
+     "lowerRankOnly": [
+      8184,
+      10537
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Frost Resistance Totem",
+     "ids": [
+      8181,
+      10478,
+      10479
+     ],
+     "lowerRankOnly": [
+      8181,
+      10478
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Nature Resistance Totem",
+     "ids": [
+      10595,
+      10600,
+      10601
+     ],
+     "lowerRankOnly": [
+      10595,
+      10600
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Grace of Air Totem",
+     "ids": [
+      8835,
+      10627,
+      25359
+     ],
+     "lowerRankOnly": [
+      8835
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Grounding Totem",
+     "ids": [
+      8177
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Stoneclaw Totem",
+     "ids": [
+      5730,
+      6390,
+      6391,
+      6392,
+      10427,
+      10428
+     ],
+     "lowerRankOnly": [
+      5730,
+      6390,
+      6391,
+      6392,
+      10427
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Windfury Totem",
+     "ids": [
+      8512,
+      10613,
+      10614
+     ],
+     "lowerRankOnly": [
+      8512,
+      10613
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Windwall Totem",
+     "ids": [
+      15107,
+      15111,
+      15112
+     ],
+     "lowerRankOnly": [
+      15107,
+      15111
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Earthbind Totem",
+     "ids": [
+      2484
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Stoneskin Totem",
+     "ids": [
+      8071,
+      8154,
+      8155,
+      10406,
+      10407,
+      10408
+     ],
+     "lowerRankOnly": [
+      8071,
+      8154,
+      8155,
+      10406,
+      10407
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Strength of Earth Totem",
+     "ids": [
+      8075,
+      8160,
+      8161,
+      10442,
+      25361
+     ],
+     "lowerRankOnly": [
+      8075,
+      8160,
+      8161
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Tremor Totem",
+     "ids": [
+      8143
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Flametongue Weapon",
+     "ids": [
+      8024,
+      8027,
+      8030,
+      16339,
+      16341,
+      16342
+     ],
+     "lowerRankOnly": [
+      8024,
+      8027,
+      8030,
+      16339,
+      16341
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Frostbrand Weapon",
+     "ids": [
+      8033,
+      8038,
+      10456,
+      16355,
+      16356
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Rockbiter Weapon",
+     "ids": [
+      8017,
+      8018,
+      8019,
+      10399,
+      16314,
+      16315,
+      16316
+     ],
+     "lowerRankOnly": [
+      8017,
+      8018,
+      8019,
+      10399,
+      16314,
+      16315
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Windfury Weapon",
+     "ids": [
+      8232,
+      8235,
+      10486,
+      16362
+     ],
+     "lowerRankOnly": [
+      8232,
+      8235,
+      10486
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Stormstrike",
+     "ids": [
+      17364
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Melee",
+     "ids": [
+      1
+     ],
+     "note": "excluded from activity",
+     "excludeFromActivity": true,
+     "castTime": 0.0
+    },
+    {
+     "name": "Healing Stream Totem",
+     "ids": [
+      5394,
+      6375,
+      6377,
+      10462,
+      10463
+     ],
+     "lowerRankOnly": [
+      5394,
+      6375,
+      6377,
+      10462
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Mana Spring Totem",
+     "ids": [
+      5675,
+      10495,
+      10496,
+      10497
+     ],
+     "lowerRankOnly": [
+      5675,
+      10495,
+      10496
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Healing Wave",
+     "ids": [
+      10396
+     ],
+     "note": "rank 9; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Healing Wave",
+     "ids": [
+      939,
+      959,
+      8005,
+      10395
+     ],
+     "note": "rank 5-8; overheal%",
+     "castTime": 3.0
+    },
+    {
+     "name": "Healing Wave",
+     "ids": [
+      331,
+      332,
+      547,
+      913
+     ],
+     "note": "rank 1-4; overheal%",
+     "castTime": 2.5
+    },
+    {
+     "name": "Lesser Healing Wave",
+     "ids": [
+      10468
+     ],
+     "note": "rank 6; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Lesser Healing Wave",
+     "ids": [
+      10467,
+      10466,
+      8010,
+      8008,
+      8004
+     ],
+     "note": "rank 1-5; overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Water Shield",
+     "ids": [
+      408510
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Totemic Call",
+     "ids": [
+      36936,
+      437009,
+      66842
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Rage of the Farseer",
+     "ids": [
+      425336
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Riptide",
+     "ids": [
+      1239242,
+      1239243,
+      408521
+     ],
+     "note": "overheal%",
+     "castTime": 1.5
+    },
+    {
+     "name": "Ghost Wolf",
+     "ids": [
+      2645,
+      1238640
+     ],
+     "castTime": 0.0
+    }
+   ],
+   "aoe": [
+    {
+     "name": "Chain Heal",
+     "ids": [
+      10623
+     ],
+     "note": "rank 3; overheal%",
+     "castTime": 2.5
+    },
+    {
+     "name": "Chain Heal",
+     "ids": [
+      10622
+     ],
+     "note": "rank 2; overheal%",
+     "castTime": 2.5
+    },
+    {
+     "name": "Chain Heal",
+     "ids": [
+      1064
+     ],
+     "note": "rank 1; overheal%",
+     "castTime": 2.5
+    },
+    {
+     "name": "Chain Lightning",
+     "ids": [
+      421,
+      930,
+      2860,
+      10605
+     ],
+     "lowerRankOnly": [
+      421,
+      930,
+      2860
+     ],
+     "castTime": 2.0
+    },
+    {
+     "name": "Fire Nova Totem",
+     "ids": [
+      1535,
+      8498,
+      8499,
+      11314,
+      11315,
+      408341,
+      408342,
+      408343,
+      408344,
+      408345,
+      408346,
+      408424
+     ],
+     "lowerRankOnly": [
+      1535,
+      8498,
+      8499,
+      11314
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Magma Totem",
+     "ids": [
+      8190,
+      10585,
+      10586,
+      10587
+     ],
+     "lowerRankOnly": [
+      8190,
+      10585,
+      10586
+     ],
+     "castTime": 1.5
+    }
+   ],
+   "cooldowns": [
+    {
+     "name": "Innervate",
+     "ids": [
+      29166
+     ],
+     "cooldown": 360,
+     "activeSeconds": 20
+    },
+    {
+     "name": "Power Infusion",
+     "ids": [
+      10060
+     ],
+     "cooldown": 180,
+     "activeSeconds": 15
+    },
+    {
+     "name": "Elemental Mastery",
+     "ids": [
+      16166
+     ],
+     "cooldown": 180
+    },
+    {
+     "name": "Mana Tide Totem",
+     "ids": [
+      17354,
+      16190,
+      17359,
+      1325256
+     ],
+     "cooldown": 300
+    },
+    {
+     "name": "Nature's Swiftness",
+     "ids": [
+      16188
+     ],
+     "cooldown": 180
+    }
+   ]
+  },
+  "Warlock": {
+   "single": [
+    {
+     "name": "Armor",
+     "ids": [
+      706,
+      1086,
+      11733,
+      11734,
+      11735
+     ],
+     "lowerRankOnly": [
+      706,
+      1086,
+      11733,
+      11734
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Banish",
+     "ids": [
+      710,
+      18647
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Conflagrate",
+     "ids": [
+      17962,
+      18930,
+      18931,
+      18932
+     ],
+     "lowerRankOnly": [
+      17962,
+      18930,
+      18931
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Corruption",
+     "ids": [
+      172,
+      6222,
+      6223,
+      7648,
+      11671,
+      11672,
+      25311
+     ],
+     "lowerRankOnly": [
+      172,
+      6222,
+      6223,
+      7648,
+      11671
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Curse of Agony",
+     "ids": [
+      980,
+      1014,
+      6217,
+      11711,
+      11712,
+      11713
+     ],
+     "lowerRankOnly": [
+      980,
+      1014,
+      6217,
+      11711,
+      11712
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Curse of Doom",
+     "ids": [
+      603
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Curse of Recklessness",
+     "ids": [
+      704,
+      7658,
+      7659,
+      11717
+     ],
+     "note": "uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      704,
+      7658,
+      7659
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Curse of the Elements",
+     "ids": [
+      1490,
+      11721,
+      11722,
+      1311680
+     ],
+     "note": "uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      1490,
+      11721
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Curse of Tongues",
+     "ids": [
+      1714,
+      11719
+     ],
+     "lowerRankOnly": [
+      1714
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Curse of Weakness",
+     "ids": [
+      702,
+      1108,
+      6205,
+      7646,
+      11707,
+      11708
+     ],
+     "lowerRankOnly": [
+      702,
+      1108,
+      6205,
+      7646,
+      11707
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Death Coil",
+     "ids": [
+      6789,
+      17925,
+      17926
+     ],
+     "lowerRankOnly": [
+      6789,
+      17925
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Drain Life",
+     "ids": [
+      689,
+      699,
+      709,
+      7651,
+      11699,
+      11700
+     ],
+     "lowerRankOnly": [
+      689,
+      699,
+      709,
+      7651,
+      11699
+     ],
+     "castTime": 2.5
+    },
+    {
+     "name": "Drain Mana",
+     "ids": [
+      5138,
+      6226,
+      11703,
+      11704
+     ],
+     "lowerRankOnly": [
+      5138,
+      6226,
+      11703
+     ],
+     "castTime": 2.5
+    },
+    {
+     "name": "Drain Soul",
+     "ids": [
+      1120,
+      8288,
+      8289,
+      11675
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Fear",
+     "ids": [
+      5782,
+      6213,
+      6215
+     ],
+     "lowerRankOnly": [
+      5782,
+      6213
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Health Funnel",
+     "ids": [
+      755,
+      3698,
+      3699,
+      3700,
+      11693,
+      11694,
+      11695
+     ],
+     "lowerRankOnly": [
+      755,
+      3698,
+      3699,
+      3700,
+      11693,
+      11694
+     ],
+     "castTime": 3.0
+    },
+    {
+     "name": "Immolate",
+     "ids": [
+      348,
+      707,
+      1094,
+      2941,
+      11665,
+      11667,
+      11668,
+      25309
+     ],
+     "lowerRankOnly": [
+      348,
+      707,
+      1094,
+      2941,
+      11665,
+      11667
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Life Tap",
+     "ids": [
+      1454,
+      1455,
+      1456,
+      11687,
+      11688,
+      11689
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Searing Pain",
+     "ids": [
+      5676,
+      17919,
+      17920,
+      17921,
+      17922,
+      17923
+     ],
+     "lowerRankOnly": [
+      5676,
+      17919,
+      17920,
+      17921,
+      17922
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Shadow Bolt",
+     "ids": [
+      686,
+      695,
+      705,
+      1088,
+      1106,
+      7647,
+      11659,
+      11660,
+      11661,
+      25307
+     ],
+     "lowerRankOnly": [
+      686,
+      695,
+      705,
+      1088,
+      1106,
+      7647,
+      11659,
+      11660
+     ],
+     "castTime": 2.5
+    },
+    {
+     "name": "Shadowburn",
+     "ids": [
+      17877,
+      18867,
+      18868,
+      18869,
+      18870,
+      18871
+     ],
+     "lowerRankOnly": [
+      17877,
+      18867,
+      18868,
+      18869,
+      18870
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Siphon Life",
+     "ids": [
+      18265,
+      18879,
+      18880,
+      18881
+     ],
+     "lowerRankOnly": [
+      18265,
+      18879,
+      18880
+     ],
+     "castTime": 4.5
+    },
+    {
+     "name": "Soul Fire",
+     "ids": [
+      6353,
+      17924
+     ],
+     "lowerRankOnly": [
+      6353
+     ],
+     "castTime": 4.0
+    },
+    {
+     "name": "Soul Link",
+     "ids": [
+      19028
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Melee!",
+     "ids": [
+      1
+     ],
+     "note": "excluded from activity",
+     "excludeFromActivity": true,
+     "castTime": 0.0
+    },
+    {
+     "name": "Shoot (wand)",
+     "ids": [
+      5019
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Soul Harvest",
+     "ids": [
+      1242853
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Fel Domination",
+     "ids": [
+      18708
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Wrack",
+     "ids": [
+      1316697
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Incinerate",
+     "ids": [
+      1293812,
+      1293813
+     ],
+     "castTime": 2.0
+    },
+    {
+     "name": "Conflagrate",
+     "ids": [
+      1293817
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Amplify Curse",
+     "ids": [
+      18288
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Bane of Havoc",
+     "ids": [
+      1225228
+     ],
+     "castTime": 0.0
+    }
+   ],
+   "aoe": [
+    {
+     "name": "Hellfire",
+     "ids": [
+      11684,
+      11683,
+      1949
+     ],
+     "lowerRankOnly": [
+      11683,
+      1949
+     ],
+     "castTime": 7.5
+    },
+    {
+     "name": "Rain of Fire",
+     "ids": [
+      5740,
+      6219,
+      11677,
+      11678
+     ],
+     "lowerRankOnly": [
+      5740,
+      6219,
+      11677
+     ],
+     "castTime": 4.0
+    }
+   ],
+   "cooldowns": [
+    {
+     "name": "Power Infusion",
+     "ids": [
+      10060
+     ],
+     "cooldown": 180,
+     "activeSeconds": 20
+    }
+   ]
+  },
+  "Warrior": {
+   "single": [
+    {
+     "name": "Battle Shout",
+     "ids": [
+      6673,
+      5242,
+      6192,
+      11549,
+      11550,
+      11551,
+      25289
+     ],
+     "note": "uptime by you total%",
+     "uptime": true,
+     "lowerRankOnly": [
+      6673,
+      5242,
+      6192,
+      11549,
+      11550
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Berserker Stance",
+     "ids": [
+      2458
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Bloodthirst",
+     "ids": [
+      23881,
+      23892,
+      23893,
+      23894
+     ],
+     "lowerRankOnly": [
+      23881,
+      23892,
+      23893
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Charge",
+     "ids": [
+      100,
+      6178,
+      11578,
+      1240288,
+      1240289
+     ],
+     "lowerRankOnly": [
+      100,
+      6178
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Concussion Blow",
+     "ids": [
+      12809
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Defensive Stance",
+     "ids": [
+      71
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Demoralizing Shout",
+     "ids": [
+      1160,
+      6190,
+      11554,
+      11555,
+      11556
+     ],
+     "note": "uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      1160,
+      6190,
+      11554,
+      11555
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Disarm",
+     "ids": [
+      676
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Execute",
+     "ids": [
+      5308,
+      20658,
+      20660,
+      20661,
+      20647,
+      20662
+     ],
+     "lowerRankOnly": [
+      5308,
+      20658,
+      20660,
+      20661
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Hamstring",
+     "ids": [
+      1715,
+      7372,
+      7373
+     ],
+     "note": "Flurry uptime total%",
+     "uptime": true,
+     "lowerRankOnly": [
+      1715,
+      7372
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Heroic Strike",
+     "ids": [
+      78,
+      284,
+      285,
+      1608,
+      11564,
+      11565,
+      11566,
+      11567,
+      25286
+     ],
+     "note": "excluded from activity",
+     "excludeFromActivity": true,
+     "lowerRankOnly": [
+      78,
+      284,
+      285,
+      1608,
+      11564,
+      11565,
+      11566
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Intercept",
+     "ids": [
+      20252,
+      20616,
+      20617
+     ],
+     "lowerRankOnly": [
+      20252,
+      20616
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Intimidating Shout",
+     "ids": [
+      5246
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Mocking Blow",
+     "ids": [
+      694,
+      7400,
+      7402,
+      20559,
+      20560
+     ],
+     "lowerRankOnly": [
+      694,
+      7400,
+      7402,
+      20559
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Overpower",
+     "ids": [
+      7384,
+      7887,
+      11584,
+      11585
+     ],
+     "lowerRankOnly": [
+      7384,
+      7887,
+      11584
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Pummel",
+     "ids": [
+      6552,
+      6554
+     ],
+     "lowerRankOnly": [
+      6552
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Rend",
+     "ids": [
+      772,
+      6546,
+      6547,
+      6548,
+      11572,
+      11573,
+      11574
+     ],
+     "lowerRankOnly": [
+      772,
+      6546,
+      6547,
+      6548,
+      11572,
+      11573
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Revenge",
+     "ids": [
+      6572,
+      6574,
+      7379,
+      11600,
+      11601,
+      25288
+     ],
+     "lowerRankOnly": [
+      6572,
+      6574,
+      7379,
+      11600
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Shield Bash",
+     "ids": [
+      72,
+      1671,
+      1672
+     ],
+     "lowerRankOnly": [
+      72,
+      1671
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Shield Block",
+     "ids": [
+      2565
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Shield Slam",
+     "ids": [
+      23922,
+      23923,
+      23924,
+      23925
+     ],
+     "lowerRankOnly": [
+      23922,
+      23923,
+      23924
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Slam",
+     "ids": [
+      1464,
+      8820,
+      11604,
+      11605,
+      1310199,
+      1310200
+     ],
+     "lowerRankOnly": [
+      1464,
+      8820,
+      11604
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Sunder Armor",
+     "ids": [
+      7386,
+      7405,
+      8380,
+      11596,
+      11597
+     ],
+     "note": "uptime%",
+     "uptime": true,
+     "lowerRankOnly": [
+      7386,
+      7405,
+      8380,
+      11596
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Sunder Armor% on targets < 5 stacks",
+     "ids": [
+      99999
+     ],
+     "castTime": 0.0
+    },
+    {
+     "name": "Taunt",
+     "ids": [
+      355
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Thunder Clap",
+     "ids": [
+      6343,
+      8198,
+      8204,
+      8205,
+      11580,
+      11581
+     ],
+     "lowerRankOnly": [
+      6343,
+      8198,
+      8204,
+      8205,
+      11580
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Melee",
+     "ids": [
+      1
+     ],
+     "note": "Deep Wounds uptime total%",
+     "uptime": true,
+     "castTime": 0.0
+    },
+    {
+     "name": "Reckless Swings",
+     "ids": [
+      1329555
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Victory Rush",
+     "ids": [
+      402927
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Battle Stance",
+     "ids": [
+      2457
+     ],
+     "castTime": 1.0
+    },
+    {
+     "name": "Piercing Howl",
+     "ids": [
+      12323
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Spearing Strike",
+     "ids": [
+      1310222
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Retaliation",
+     "ids": [
+      20230
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Mortal Strike",
+     "ids": [
+      12294,
+      21552,
+      21553
+     ],
+     "castTime": 1.5
+    },
+    {
+     "name": "Sweeping Strikes",
+     "ids": [
+      12292
+     ],
+     "castTime": 0.0
+    }
+   ],
+   "aoe": [
+    {
+     "name": "Cleave",
+     "ids": [
+      845,
+      7369,
+      11608,
+      11609,
+      20569
+     ],
+     "lowerRankOnly": [
+      845,
+      7369,
+      11608,
+      11609
+     ],
+     "castTime": 0.5
+    },
+    {
+     "name": "Whirlwind",
+     "ids": [
+      1680,
+      190411
+     ],
+     "castTime": 1.5
+    }
+   ],
+   "cooldowns": [
+    {
+     "name": "Berserker Rage",
+     "ids": [
+      18499
+     ],
+     "cooldown": 30
+    },
+    {
+     "name": "Bloodrage",
+     "ids": [
+      2687
+     ],
+     "cooldown": 60
+    },
+    {
+     "name": "Challenging Shout",
+     "ids": [
+      1161
+     ],
+     "cooldown": 600
+    },
+    {
+     "name": "Death Wish",
+     "ids": [
+      12328
+     ],
+     "cooldown": 180,
+     "activeSeconds": 30
+    },
+    {
+     "name": "Last Stand",
+     "ids": [
+      12975
+     ],
+     "cooldown": 600
+    },
+    {
+     "name": "Recklessness",
+     "ids": [
+      1719
+     ],
+     "cooldown": 1800,
+     "activeSeconds": 15
+    },
+    {
+     "name": "Shield Wall",
+     "ids": [
+      871
+     ],
+     "cooldown": 1800
+    }
+   ]
+  }
+ },
+ "consumableCasts": [
+  {
+   "name": "Greater/Lesser Stoneshield Potion",
+   "ids": [
+    17540,
+    4941
+   ],
+   "activeSeconds": 120
+  },
+  {
+   "name": "Limited Invulnerability Potion",
+   "ids": [
+    3169
+   ],
+   "activeSeconds": 6
+  },
+  {
+   "name": "Living/Free Action Potion",
+   "ids": [
+    6615,
+    24364
+   ],
+   "activeSeconds": 30
+  },
+  {
+   "name": "Purification Potion",
+   "ids": [
+    17550
+   ]
+  },
+  {
+   "name": "Restorative Potion",
+   "ids": [
+    11359
+   ],
+   "activeSeconds": 30
+  },
+  {
+   "name": "Great Rage/Rage Potion",
+   "ids": [
+    6613,
+    6612
+   ]
+  },
+  {
+   "name": "Mighty Rage Potion",
+   "ids": [
+    17528
+   ],
+   "activeSeconds": 20
+  },
+  {
+   "name": "Major Healing Potion",
+   "ids": [
+    17534
+   ]
+  },
+  {
+   "name": "all other Healing Potions",
+   "ids": [
+    439,
+    440,
+    441,
+    2024,
+    4042,
+    1244431,
+    1244432,
+    1248478,
+    1251230,
+    1231578,
+    1244863,
+    1244864,
+    1244865,
+    1244866,
+    1244867,
+    1312698
+   ]
+  },
+  {
+   "name": "Major Rejuvenation Potion",
+   "ids": [
+    22729
+   ]
+  },
+  {
+   "name": "Major Mana Potion",
+   "ids": [
+    17531
+   ]
+  },
+  {
+   "name": "all other Mana Potions",
+   "ids": [
+    11903,
+    17530,
+    2023,
+    438,
+    437,
+    1312702
+   ]
+  },
+  {
+   "name": "Demonic Rune/Dark Rune",
+   "ids": [
+    27869,
+    16666
+   ]
+  },
+  {
+   "name": "Major/Greater Healthstone",
+   "ids": [
+    23477,
+    23476,
+    23475,
+    11732
+   ]
+  },
+  {
+   "name": "Night Dragon's Breath",
+   "ids": [
+    15701
+   ]
+  },
+  {
+   "name": "Mana Ruby",
+   "ids": [
+    10058
+   ]
+  },
+  {
+   "name": "all other Mana Gems",
+   "ids": [
+    5405,
+    10052,
+    10057
+   ]
+  },
+  {
+   "name": "Thistle Tea",
+   "ids": [
+    9512
+   ]
+  },
+  {
+   "name": "Whipper Root Tuber",
+   "ids": [
+    15700
+   ]
+  },
+  {
+   "name": "Anti-Venoms and similar",
+   "ids": [
+    16537,
+    3592,
+    23786,
+    7932,
+    7935
+   ]
+  },
+  {
+   "name": "Elixir of Poison Resistance",
+   "ids": [
+    26677
+   ]
+  },
+  {
+   "name": "Fishliver Oil",
+   "ids": [
+    7396
+   ]
+  },
+  {
+   "name": "Bandages",
+   "ids": [
+    18610,
+    18608,
+    10839,
+    10838,
+    7927,
+    7926,
+    3268,
+    3267,
+    1159,
+    746,
+    23696,
+    30020,
+    470345
+   ]
+  },
+  {
+   "name": "Gift of Arthas",
+   "ids": [
+    11374
+   ],
+   "note": "uptime%",
+   "uptime": true
+  },
+  {
+   "name": "Lei of Lilies",
+   "ids": [
+    18832
+   ]
+  },
+  {
+   "name": "Flask of Petrification",
+   "ids": [
+    17624
+   ]
+  },
+  {
+   "name": "Magic Dust/Snowball",
+   "ids": [
+    1090,
+    21343
+   ]
+  },
+  {
+   "name": "Forever Combat Potions",
+   "ids": [
+    1252554,
+    1250900,
+    1250776,
+    1250889,
+    1248796,
+    1248831,
+    1248832,
+    1252558,
+    1252559,
+    1252525,
+    1252526,
+    1252543,
+    1252544,
+    1252545,
+    1252546,
+    1251924,
+    1251936,
+    1251946,
+    1251919,
+    1251922,
+    1251923,
+    1251931,
+    1251932,
+    1251935,
+    1251937,
+    1251938,
+    1251940,
+    1251947,
+    1251948,
+    1251933,
+    1251942,
+    1251944,
+    1251945,
+    1251986
+   ]
+  },
+  {
+   "name": "Magic Resistance Potions",
+   "ids": [
+    11364,
+    2380
+   ]
+  },
+  {
+   "name": "all other Rejuvenation Potions",
+   "ids": [
+    2370,
+    11387,
+    1295688
+   ]
+  },
+  {
+   "name": "Dreamless Sleep Potions",
+   "ids": [
+    24360,
+    15822
+   ]
+  },
+  {
+   "name": "Utility Potions (speed, invisibility)",
+   "ids": [
+    2379,
+    7840,
+    11392,
+    3680
+   ]
+  }
+ ],
+ "engineering": [
+  {
+   "name": "Goblin Sapper Charge",
+   "ids": [
+    13241
+   ]
+  },
+  {
+   "name": "Dense Dynamite",
+   "ids": [
+    23063
+   ]
+  },
+  {
+   "name": "SAF-T Clever Dynamite",
+   "ids": [
+    1269282
+   ]
+  },
+  {
+   "name": "Other Dynamite",
+   "ids": [
+    23000,
+    12419,
+    4062,
+    4061,
+    4054,
+    8331,
+    1269155,
+    1269264
+   ]
+  },
+  {
+   "name": "Grenades",
+   "ids": [
+    4068,
+    19769,
+    1269270,
+    1269330,
+    1317268,
+    13808
+   ]
+  },
+  {
+   "name": "Bombs",
+   "ids": [
+    12543,
+    19784,
+    16040,
+    19821,
+    4064,
+    4065,
+    4066,
+    4067,
+    4069,
+    12421,
+    1269161,
+    1269192,
+    1269216,
+    1269272,
+    1269278,
+    1269334,
+    1269337
+   ]
+  },
+  {
+   "name": "Dragonfire Potion",
+   "ids": [
+    1252554
+   ]
+  },
+  {
+   "name": "Caustic Smog Potion",
+   "ids": [
+    1252543,
+    1252525
+   ]
+  },
+  {
+   "name": "Cloud of Chained Essence",
+   "ids": [
+    1300240,
+    12766
+   ]
+  },
+  {
+   "name": "Crystal Charge",
+   "ids": [
+    15239
+   ]
+  },
+  {
+   "name": "Stratholme Holy Water",
+   "ids": [
+    17291
+   ]
+  },
+  {
+   "name": "Smokey's Lighter",
+   "ids": [
+    17283
+   ]
+  },
+  {
+   "name": "Gadgets",
+   "ids": [
+    13278,
+    13183,
+    13237,
+    13258,
+    4074,
+    4100,
+    12562,
+    1269265,
+    4060,
+    5134
+   ]
+  },
+  {
+   "name": "Target Dummy / Thornling",
+   "ids": [
+    4072,
+    19805,
+    27661,
+    22792,
+    4071
+   ]
+  },
+  {
+   "name": "Oil of Immolation",
+   "ids": [
+    11350
+   ]
+  }
+ ],
+ "trinketsAndRacials": [
+  {
+   "name": "Blessed Prayer Beads",
+   "ids": [
+    24354
+   ],
+   "cooldown": 120,
+   "activeSeconds": 20
+  },
+  {
+   "name": "Enamored Water Spirit",
+   "ids": [
+    24854
+   ],
+   "cooldown": 180
+  },
+  {
+   "name": "Hibernation Crystal",
+   "ids": [
+    24998
+   ],
+   "cooldown": 90,
+   "activeSeconds": 15,
+   "aura": true
+  },
+  {
+   "name": "Second Wind",
+   "ids": [
+    15604
+   ],
+   "cooldown": 900
+  },
+  {
+   "name": "Draconic Infused Emblem",
+   "ids": [
+    27675,
+    1318930
+   ],
+   "aura": true
+  },
+  {
+   "name": "Talisman of Ascendance",
+   "ids": [
+    28200,
+    28204
+   ],
+   "cooldown": 60,
+   "activeSeconds": 15,
+   "aura": true
+  },
+  {
+   "name": "Diamond Flask",
+   "ids": [
+    24427,
+    1318070
+   ],
+   "cooldown": 360,
+   "activeSeconds": 60,
+   "aura": true
+  },
+  {
+   "name": "Devilsaur Eye",
+   "ids": [
+    24352
+   ],
+   "cooldown": 120,
+   "activeSeconds": 20,
+   "aura": true
+  },
+  {
+   "name": "Earthstrike",
+   "ids": [
+    25891
+   ],
+   "cooldown": 120,
+   "activeSeconds": 20,
+   "aura": true
+  },
+  {
+   "name": "Cold Eye Basilisk",
+   "ids": [
+    1139
+   ]
+  },
+  {
+   "name": "Heart of Noxxion",
+   "ids": [
+    21954
+   ]
+  },
+  {
+   "name": "Major Recombobulator",
+   "ids": [
+    23064
+   ]
+  },
+  {
+   "name": "Haste (Manual Crowd Pummeler; weapon)",
+   "ids": [
+    13494
+   ]
+  },
+  {
+   "name": "Spell Blasting (Wrath of Cenarius; ring)",
+   "ids": [
+    25907
+   ],
+   "aura": true
+  },
+  {
+   "name": "Spell Vulnerability (Nightfall; weapon)",
+   "ids": [
+    23605
+   ]
+  },
+  {
+   "name": "Berserking",
+   "ids": [
+    26635,
+    20554
+   ],
+   "cooldown": 180,
+   "activeSeconds": 15,
+   "aura": true
+  },
+  {
+   "name": "Blood Fury",
+   "ids": [
+    20572
+   ],
+   "cooldown": 120
+  },
+  {
+   "name": "Desperate Prayer",
+   "ids": [
+    19243
+   ],
+   "cooldown": 600
+  },
+  {
+   "name": "Elune's Grace",
+   "ids": [
+    2651
+   ],
+   "cooldown": 300,
+   "activeSeconds": 15,
+   "aura": true
+  },
+  {
+   "name": "Escape Artist",
+   "ids": [
+    20589
+   ]
+  },
+  {
+   "name": "Fear Ward",
+   "ids": [
+    6346
+   ]
+  },
+  {
+   "name": "Stoneform",
+   "ids": [
+    20594
+   ],
+   "cooldown": 180,
+   "activeSeconds": 8,
+   "aura": true
+  },
+  {
+   "name": "War Stomp",
+   "ids": [
+    20549
+   ],
+   "cooldown": 120
+  },
+  {
+   "name": "Will of the Forsaken",
+   "ids": [
+    7744
+   ]
+  },
+  {
+   "name": "Blackhand's Breadth",
+   "ids": [
+    1318944
+   ]
+  },
+  {
+   "name": "Weakness Analyzer",
+   "ids": [
+    1291101
+   ]
+  },
+  {
+   "name": "Eye of the Beast",
+   "ids": [
+    1287840
+   ]
+  },
+  {
+   "name": "Serenity Field",
+   "ids": [
+    1291103
+   ]
+  },
+  {
+   "name": "Adaptive Combat Assistant",
+   "ids": [
+    1291097
+   ]
+  },
+  {
+   "name": "Burst of Knowledge",
+   "ids": [
+    15646
+   ]
+  },
+  {
+   "name": "Flamebreak Talisman",
+   "ids": [
+    1315878
+   ]
+  },
+  {
+   "name": "Mindtap Talisman",
+   "ids": [
+    1302205
+   ]
+  },
+  {
+   "name": "Behemoth Bones",
+   "ids": [
+    1315849
+   ]
+  },
+  {
+   "name": "Sanctified Orb",
+   "ids": [
+    24865
+   ]
+  },
+  {
+   "name": "Defender's Grip Stabilizer",
+   "ids": [
+    1291105
+   ]
+  },
+  {
+   "name": "Mark of Tyranny",
+   "ids": [
+    1287842
+   ]
+  },
+  {
+   "name": "Zarla's Snack Pouch",
+   "ids": [
+    1315190
+   ]
+  },
+  {
+   "name": "Cannonball Runner",
+   "ids": [
+    6251
+   ]
+  },
+  {
+   "name": "Ankh of Life",
+   "ids": [
+    1317424
+   ]
+  },
+  {
+   "name": "Golden Banana",
+   "ids": [
+    1287571
+   ]
+  },
+  {
+   "name": "Lifestone",
+   "ids": [
+    17712
+   ]
+  },
+  {
+   "name": "Vigilance Charm",
+   "ids": [
+    1302264
+   ]
+  },
+  {
+   "name": "Devilsaur Tooth",
+   "ids": [
+    24353
+   ]
+  },
+  {
+   "name": "Frozen Heart of the Mountain",
+   "ids": [
+    1249110
+   ]
+  },
+  {
+   "name": "Toy Soldier",
+   "ids": [
+    1293820
+   ]
+  },
+  {
+   "name": "Blazing Emblem",
+   "ids": [
+    13744
+   ]
+  },
+  {
+   "name": "Greater Insignia (Horde or Alliance)",
+   "ids": [
+    438273
+   ]
+  },
+  {
+   "name": "Heart of the Primeval",
+   "ids": [
+    1295233
+   ]
+  },
+  {
+   "name": "Everlook Delivery Bot",
+   "ids": [
+    1295271
+   ]
+  },
+  {
+   "name": "Scalding Flamehoof",
+   "ids": [
+    1309551
+   ]
+  },
+  {
+   "name": "Gnomish Net-o-Matic Projector",
+   "ids": [
+    13120
+   ]
+  },
+  {
+   "name": "Barov Peasant Caller",
+   "ids": [
+    18307,
+    18308
+   ]
+  },
+  {
+   "name": "Counterattack Lodestone",
+   "ids": [
+    1302356
+   ]
+  },
+  {
+   "name": "Talisman of Arathor / Defiler's Talisman",
+   "ids": [
+    23991,
+    25746,
+    25747,
+    25750
+   ]
+  },
+  {
+   "name": "Molten Heart of the Mountain",
+   "ids": [
+    1249113
+   ]
+  },
+  {
+   "name": "Theka's Last Breath",
+   "ids": [
+    1294617
+   ]
+  },
+  {
+   "name": "Parachute-Priest Pager",
+   "ids": [
+    1295272
+   ]
+  },
+  {
+   "name": "Lucky Shovelnose Tuft",
+   "ids": [
+    1315844
+   ]
+  },
+  {
+   "name": "Robe of the Archmage",
+   "ids": [
+    18385
+   ]
+  },
+  {
+   "name": "Celestial Orb",
+   "ids": [
+    9253
+   ]
+  },
+  {
+   "name": "Mechanical Dragonlings (all)",
+   "ids": [
+    4073,
+    23075,
+    19804
+   ]
+  },
+  {
+   "name": "Elemental Reflectors (fire, frost, shadow)",
+   "ids": [
+    23097,
+    23131,
+    23132
+   ]
+  },
+  {
+   "name": "Cloaking Device / Emergency Field Cloak",
+   "ids": [
+    4079
+   ]
+  },
+  {
+   "name": "Abyss Shard",
+   "ids": [
+    25112
+   ]
+  },
+  {
+   "name": "Smolderweb's Eye",
+   "ids": [
+    1308917
+   ]
+  },
+  {
+   "name": "Thaelemaches' Talisman",
+   "ids": [
+    1299440
+   ]
+  },
+  {
+   "name": "Fire Ruby",
+   "ids": [
+    24389
+   ]
+  },
+  {
+   "name": "Infernal Lasso",
+   "ids": [
+    443265
+   ]
+  },
+  {
+   "name": "Seed of Eternity",
+   "ids": [
+    1308118
+   ]
+  },
+  {
+   "name": "Smoking Heart of the Mountain",
+   "ids": [
+    1300752
+   ]
+  },
+  {
+   "name": "Mark of Resolution",
+   "ids": [
+    21956
+   ]
+  },
+  {
+   "name": "Nifty Stopwatch",
+   "ids": [
+    14530
+   ]
+  },
+  {
+   "name": "Lichbane",
+   "ids": [
+    1296564
+   ]
+  },
+  {
+   "name": "Ramstein's Lightning Bolts",
+   "ids": [
+    1299443
+   ]
+  },
+  {
+   "name": "Emblem of Slamming",
+   "ids": [
+    1315972
+   ]
+  },
+  {
+   "name": "Prismcharm",
+   "ids": [
+    19638
+   ]
+  },
+  {
+   "name": "Gnomish Battle Chicken",
+   "ids": [
+    23133
+   ]
+  },
+  {
+   "name": "Goblin Bomb Dispenser",
+   "ids": [
+    23134
+   ]
+  },
+  {
+   "name": "Gnomish Shrink Ray",
+   "ids": [
+    13006
+   ]
+  },
+  {
+   "name": "Gnomish Universal Remote",
+   "ids": [
+    8344
+   ]
+  },
+  {
+   "name": "Gnomish Poultryizer",
+   "ids": [
+    1270941
+   ]
+  },
+  {
+   "name": "EZ-Thro Bronze Mortar",
+   "ids": [
+    1269268
+   ]
+  },
+  {
+   "name": "Everlook Pathcarver",
+   "ids": [
+    1295270
+   ]
+  },
+  {
+   "name": "Minor Recombobulator",
+   "ids": [
+    18805
+   ]
+  },
+  {
+   "name": "Six Demon Bag",
+   "ids": [
+    14537
+   ]
+  },
+  {
+   "name": "Linken's Boomerang",
+   "ids": [
+    15712
+   ]
+  },
+  {
+   "name": "Tidal Charm",
+   "ids": [
+    835
+   ]
+  },
+  {
+   "name": "Thunderbrew's Boot Flask",
+   "ids": [
+    12257
+   ]
+  },
+  {
+   "name": "Ragged John's Neverending Cup",
+   "ids": [
+    20587
+   ]
+  },
+  {
+   "name": "Heart of the Scale",
+   "ids": [
+    17275
+   ]
+  },
+  {
+   "name": "Spectral Essence",
+   "ids": [
+    1298497
+   ]
+  },
+  {
+   "name": "Arena Grand Master",
+   "ids": [
+    23506
+   ]
+  },
+  {
+   "name": "Luffa",
+   "ids": [
+    23595
+   ]
+  },
+  {
+   "name": "Hunting Net",
+   "ids": [
+    8312
+   ]
+  },
+  {
+   "name": "Dog Whistle",
+   "ids": [
+    9515
+   ]
+  },
+  {
+   "name": "Earthen Sigil",
+   "ids": [
+    24884
+   ]
+  },
+  {
+   "name": "Defender of the Timbermaw",
+   "ids": [
+    26066
+   ]
+  },
+  {
+   "name": "Defender of the Barkskin",
+   "ids": [
+    1294063
+   ]
+  },
+  {
+   "name": "Worgenbane Talisman",
+   "ids": [
+    1292252
+   ]
+  },
+  {
+   "name": "Roogug's Severed Head",
+   "ids": [
+    1293306
+   ]
+  },
+  {
+   "name": "Transformative Cocoon",
+   "ids": [
+    1301167
+   ]
+  },
+  {
+   "name": "Shen'dralar Relic",
+   "ids": [
+    1302359
+   ]
+  },
+  {
+   "name": "Mirage Mirror",
+   "ids": [
+    1302833
+   ]
+  },
+  {
+   "name": "Mysticbloom Seed",
+   "ids": [
+    1302874
+   ]
+  },
+  {
+   "name": "The Hanging Thread",
+   "ids": [
+    17330
+   ]
+  },
+  {
+   "name": "Inverted Stopwatch",
+   "ids": [
+    1309283
+   ]
+  },
+  {
+   "name": "Satchel of Potions",
+   "ids": [
+    1309685
+   ]
+  },
+  {
+   "name": "Mark of the Red Flight",
+   "ids": [
+    1314412
+   ]
+  },
+  {
+   "name": "Sayaad Charm",
+   "ids": [
+    1315557
+   ]
+  },
+  {
+   "name": "Winds of Tanaris",
+   "ids": [
+    1320579
+   ]
+  },
+  {
+   "name": "Grace of Earth",
+   "ids": [
+    25892
+   ]
+  },
+  {
+   "name": "Shard of the Fallen Star",
+   "ids": [
+    26789
+   ]
+  }
+ ],
+ "avoidableDamage": [
+  {
+   "name": "Whirlwind",
+   "ids": [
+    1680,
+    15589,
+    26686,
+    26084
+   ]
+  },
+  {
+   "name": "Rain of Fire",
+   "ids": [
+    5740,
+    11678,
+    11677,
+    6219,
+    28794
+   ]
+  },
+  {
+   "name": "Fire Shield",
+   "ids": [
+    8317,
+    8316,
+    2947,
+    11770,
+    11771
+   ]
+  },
+  {
+   "name": "Flames",
+   "ids": [
+    7897,
+    12796,
+    19628,
+    29115,
+    15643
+   ]
+  },
+  {
+   "name": "Cleave",
+   "ids": [
+    797,
+    3433,
+    3434,
+    3435,
+    5532,
+    11427,
+    15284,
+    15496,
+    15579,
+    15584,
+    15613,
+    15622,
+    15623,
+    15663,
+    16044,
+    17685,
+    19632,
+    19642,
+    20571,
+    20605,
+    20666,
+    20677,
+    20684,
+    20691,
+    22540,
+    26350,
+    27794,
+    19983
+   ]
+  },
+  {
+   "name": "Bomb",
+   "ids": [
+    8858,
+    9143,
+    22334
+   ]
+  },
+  {
+   "name": "Thunderclap",
+   "ids": [
+    26554,
+    8732
+   ]
+  },
+  {
+   "name": "Falling",
+   "ids": [
+    3
+   ]
+  },
+  {
+   "name": "Frost Breath",
+   "ids": [
+    3129
+   ]
+  },
+  {
+   "name": "Tail Sweep",
+   "ids": [
+    15847,
+    25653
+   ]
+  },
+  {
+   "name": "Deep Breath",
+   "ids": [
+    1297588,
+    21131,
+    21132,
+    21133,
+    21135,
+    21136,
+    21137,
+    21139
+   ]
+  },
+  {
+   "name": "Blast Nova",
+   "ids": [
+    1298428
+   ]
+  },
+  {
+   "name": "Starfall",
+   "ids": [
+    1294728
+   ]
+  },
+  {
+   "name": "Collapsing Star",
+   "ids": [
+    1271414
+   ]
+  },
+  {
+   "name": "Lunar Venting",
+   "ids": [
+    1271100
+   ]
+  },
+  {
+   "name": "Snowlder Toss",
+   "ids": [
+    1302846
+   ]
+  },
+  {
+   "name": "Stalagmite Upheaval",
+   "ids": [
+    1305105
+   ]
+  },
+  {
+   "name": "Snowdrift",
+   "ids": [
+    1305338
+   ]
+  },
+  {
+   "name": "Unstable Amethyst",
+   "ids": [
+    1306262
+   ]
+  },
+  {
+   "name": "Spore Explosion",
+   "ids": [
+    1315458
+   ]
+  },
+  {
+   "name": "Rotting Spit",
+   "ids": [
+    1263733,
+    1263738
+   ]
+  },
+  {
+   "name": "Shadow Vent",
+   "ids": [
+    1289433
+   ]
+  },
+  {
+   "name": "Lava Eruption",
+   "ids": [
+    1297431
+   ]
+  },
+  {
+   "name": "Arcane Bloom",
+   "ids": [
+    1291143,
+    1291383
+   ]
+  },
+  {
+   "name": "Boulder Toss",
+   "ids": [
+    1291088
+   ]
+  },
+  {
+   "name": "Fel Kindling",
+   "ids": [
+    1290729,
+    1313151
+   ]
+  },
+  {
+   "name": "Rain of Arrows",
+   "ids": [
+    1272606
+   ]
+  },
+  {
+   "name": "Umbral Collapse",
+   "ids": [
+    1294914
+   ]
+  },
+  {
+   "name": "Bloom",
+   "ids": [
+    1288559
+   ]
+  },
+  {
+   "name": "Lucent Beam",
+   "ids": [
+    1300821
+   ]
+  },
+  {
+   "name": "Freezing Trap",
+   "ids": [
+    1294353,
+    1294444
+   ]
+  },
+  {
+   "name": "Hurricane",
+   "ids": [
+    1289130
+   ]
+  },
+  {
+   "name": "Crushing Waters",
+   "ids": [
+    1301177
+   ]
+  },
+  {
+   "name": "Chaotic Attack",
+   "ids": [
+    1294592
+   ]
+  },
+  {
+   "name": "Storm Leap",
+   "ids": [
+    1272962
+   ]
+  },
+  {
+   "name": "Out With a Bang",
+   "ids": [
+    1292406
+   ]
+  },
+  {
+   "name": "Runic Tempest",
+   "ids": [
+    1295659
+   ]
+  },
+  {
+   "name": "Arcane Cascade",
+   "ids": [
+    1295641
+   ]
+  },
+  {
+   "name": "Inexorable Advance",
+   "ids": [
+    1297898
+   ]
+  },
+  {
+   "name": "Heaven's Wrath",
+   "ids": [
+    1250396
+   ]
+  },
+  {
+   "name": "Detonate",
+   "ids": [
+    1269508
+   ]
+  },
+  {
+   "name": "Savage Slam",
+   "ids": [
+    1269877
+   ]
+  },
+  {
+   "name": "Fan of Knives",
+   "ids": [
+    1292396
+   ]
+  },
+  {
+   "name": "Shadow Barrage",
+   "ids": [
+    1305053
+   ]
+  }
+ ],
+ "avoidableDebuffs": [
+  {
+   "name": "Silence",
+   "ids": [
+    18327
+   ]
+  },
+  {
+   "name": "War Stomp",
+   "ids": [
+    24375
+   ]
+  },
+  {
+   "name": "Freezing Trap",
+   "ids": [
+    1294353,
+    1294444
+   ]
+  },
+  {
+   "name": "Storm Leap",
+   "ids": [
+    1272962
+   ]
+  },
+  {
+   "name": "Collapsing Star",
+   "ids": [
+    1271414
+   ]
+  },
+  {
+   "name": "Snowdrift",
+   "ids": [
+    1305338
+   ]
+  },
+  {
+   "name": "Fan of Knives",
+   "ids": [
+    1292396
+   ]
+  }
+ ],
+ "buffs": {
+  "flask": [
+   17626,
+   17627,
+   17628,
+   17629,
+   1318070,
+   1293740,
+   1293741,
+   1293742,
+   1293743
+  ],
+  "elixir": [
+   3223,
+   3593,
+   7844,
+   11334,
+   11348,
+   11371,
+   11374,
+   11390,
+   11396,
+   11405,
+   11406,
+   11474,
+   15233,
+   15279,
+   16321,
+   16322,
+   16323,
+   16325,
+   16326,
+   16327,
+   16329,
+   17038,
+   17535,
+   17537,
+   17538,
+   17539,
+   21920,
+   24361,
+   24363,
+   26276,
+   30003,
+   1250918,
+   1250920,
+   1250922,
+   1250924,
+   1250925,
+   1250926,
+   1250928,
+   1250931,
+   1250932,
+   1250940,
+   1250941,
+   1250942,
+   1250944,
+   1250948,
+   1250971,
+   1245244,
+   1250972,
+   1250974,
+   1250976,
+   1250978,
+   1250979,
+   1250981,
+   1250984,
+   1250985,
+   1250986,
+   1250988,
+   1250989,
+   10672,
+   3222,
+   11328,
+   11349,
+   1327738,
+   1328118,
+   1245249,
+   1310077,
+   10667,
+   10668,
+   10669,
+   10670,
+   10671,
+   10690,
+   10691,
+   10692,
+   10693,
+   27652,
+   27653,
+   1327736,
+   1327737,
+   1327751,
+   1327753,
+   1328032,
+   3164,
+   3160,
+   439959,
+   2374,
+   3166,
+   2378,
+   2367,
+   3220,
+   673,
+   3219,
+   8212
+  ],
+  "alcohol": [
+   22789,
+   22790,
+   25722,
+   25804,
+   1229741,
+   363881,
+   25037
+  ],
+  "food": [
+   18125,
+   18141,
+   18192,
+   18194,
+   18222,
+   19705,
+   19706,
+   19708,
+   19709,
+   19710,
+   19711,
+   21149,
+   22730,
+   22731,
+   24799,
+   24870,
+   25660,
+   25661,
+   25694,
+   25804,
+   25941,
+   1248406,
+   1248420,
+   1248421,
+   1248422,
+   1248688,
+   1249519,
+   1249520,
+   1249521,
+   1249523,
+   1252566,
+   1252576,
+   1287571,
+   1249926,
+   1249927,
+   1249907,
+   18191,
+   18193,
+   1302113,
+   436432,
+   1225778,
+   1225779,
+   1225780,
+   1225782,
+   470361,
+   470367,
+   1294007
+  ],
+  "scrolls": [
+   {
+    "id": 12174,
+    "stat": "Agi",
+    "lowerRank": false
+   },
+   {
+    "id": 8117,
+    "stat": "Agi",
+    "lowerRank": true
+   },
+   {
+    "id": 8116,
+    "stat": "Agi",
+    "lowerRank": true
+   },
+   {
+    "id": 8115,
+    "stat": "Agi",
+    "lowerRank": true
+   },
+   {
+    "id": 12176,
+    "stat": "Int",
+    "lowerRank": false
+   },
+   {
+    "id": 8098,
+    "stat": "Int",
+    "lowerRank": true
+   },
+   {
+    "id": 8097,
+    "stat": "Int",
+    "lowerRank": true
+   },
+   {
+    "id": 8096,
+    "stat": "Int",
+    "lowerRank": true
+   },
+   {
+    "id": 12175,
+    "stat": "Prot",
+    "lowerRank": false
+   },
+   {
+    "id": 8095,
+    "stat": "Prot",
+    "lowerRank": true
+   },
+   {
+    "id": 8094,
+    "stat": "Prot",
+    "lowerRank": true
+   },
+   {
+    "id": 8091,
+    "stat": "Prot",
+    "lowerRank": true
+   },
+   {
+    "id": 12177,
+    "stat": "Spi",
+    "lowerRank": false
+   },
+   {
+    "id": 8114,
+    "stat": "Spi",
+    "lowerRank": true
+   },
+   {
+    "id": 8113,
+    "stat": "Spi",
+    "lowerRank": true
+   },
+   {
+    "id": 8112,
+    "stat": "Spi",
+    "lowerRank": true
+   },
+   {
+    "id": 12178,
+    "stat": "Sta",
+    "lowerRank": false
+   },
+   {
+    "id": 8101,
+    "stat": "Sta",
+    "lowerRank": true
+   },
+   {
+    "id": 8100,
+    "stat": "Sta",
+    "lowerRank": true
+   },
+   {
+    "id": 8099,
+    "stat": "Sta",
+    "lowerRank": true
+   },
+   {
+    "id": 12179,
+    "stat": "Str",
+    "lowerRank": false
+   },
+   {
+    "id": 8120,
+    "stat": "Str",
+    "lowerRank": true
+   },
+   {
+    "id": 8119,
+    "stat": "Str",
+    "lowerRank": true
+   },
+   {
+    "id": 8118,
+    "stat": "Str",
+    "lowerRank": true
+   },
+   {
+    "id": 1328119,
+    "stat": "Spd",
+    "lowerRank": false
+   },
+   {
+    "id": 1327754,
+    "stat": "Fort",
+    "lowerRank": false
+   },
+   {
+    "id": 1302303,
+    "stat": "Familiar",
+    "lowerRank": false
+   },
+   {
+    "id": 1302285,
+    "stat": "Familiar",
+    "lowerRank": true
+   },
+   {
+    "id": 1296202,
+    "stat": "Familiar",
+    "lowerRank": true
+   }
+  ]
+ }
+}

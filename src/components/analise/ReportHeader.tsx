@@ -6,6 +6,8 @@ import { fmtDateTime } from "@/lib/format";
 const TABS = [
   { key: "resumo", label: "Resumo", path: "" },
   { key: "desempenho", label: "Desempenho", path: "/desempenho" },
+  { key: "habilidades", label: "Habilidades", path: "/habilidades" },
+  { key: "preparo", label: "Preparo", path: "/preparo" },
 ] as const;
 
 export type ReportTab = (typeof TABS)[number]["key"];
@@ -37,7 +39,7 @@ export function ReportHeader({ a, active }: { a: ReportAnalysis; active: ReportT
           <ExternalLink className="h-3.5 w-3.5" />
         </a>
       </div>
-      <nav aria-label="Abas do relatório" className="flex gap-1 border-b border-borda">
+      <nav aria-label="Abas do relatório" className="flex gap-1 overflow-x-auto border-b border-borda">
         {TABS.map((t) => {
           const isActive = t.key === active;
           return (
@@ -45,7 +47,7 @@ export function ReportHeader({ a, active }: { a: ReportAnalysis; active: ReportT
               key={t.key}
               href={`/analise/${a.code}${t.path}`}
               aria-current={isActive ? "page" : undefined}
-              className={`-mb-px border-b-2 px-4 py-2.5 text-sm font-semibold transition ${
+              className={`-mb-px whitespace-nowrap border-b-2 px-4 py-2.5 text-sm font-semibold transition ${
                 isActive ? "border-sangue-vivo text-marfim" : "border-transparent text-pedra hover:text-marfim"
               }`}
             >
