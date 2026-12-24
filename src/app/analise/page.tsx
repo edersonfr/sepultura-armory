@@ -5,6 +5,7 @@ import { getGuildReports, WCL_GUILD_ID, type ReportListItem } from "@/lib/wcl-re
 import { fmtDateTime, fmtDuration } from "@/lib/format";
 import { ReportCodeForm } from "@/components/analise/ReportCodeForm";
 import { SectionTitle } from "@/components/SectionTitle";
+import { AnaliseNav } from "@/components/analise/AnaliseNav";
 
 export const metadata: Metadata = {
   title: "Análise de logs • Sepultura Armory",
@@ -34,6 +35,7 @@ export default async function AnalisePage() {
           sozinhos; para outro relatório, cole o link abaixo.
         </p>
       </header>
+      <AnaliseNav active="relatorios" />
 
       <div className="max-w-2xl rounded-lg border border-borda bg-aco p-4">
         <ReportCodeForm />
