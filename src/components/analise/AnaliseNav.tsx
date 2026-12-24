@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { TabNav } from "./TabNav";
 
 const LINKS = [
   { key: "relatorios", href: "/analise", label: "Relatórios" },
@@ -11,25 +11,7 @@ export type AnaliseSection = (typeof LINKS)[number]["key"];
 
 /** Abas da área de análise da guilda. */
 export function AnaliseNav({ active }: { active: AnaliseSection }) {
-  return (
-    <nav aria-label="Área de análise" className="flex gap-1 overflow-x-auto border-b border-borda">
-      {LINKS.map((l) => {
-        const isActive = l.key === active;
-        return (
-          <Link
-            key={l.key}
-            href={l.href}
-            aria-current={isActive ? "page" : undefined}
-            className={`-mb-px whitespace-nowrap border-b-2 px-4 py-2.5 text-sm font-semibold transition ${
-              isActive ? "border-sangue-vivo text-marfim" : "border-transparent text-pedra hover:text-marfim"
-            }`}
-          >
-            {l.label}
-          </Link>
-        );
-      })}
-    </nav>
-  );
+  return <TabNav items={LINKS} active={active} label="Área de análise" />;
 }
 
 /** Mini gráfico de linha (sem bibliotecas) para a evolução de um valor. */

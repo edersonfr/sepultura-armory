@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { fmtDuration } from "@/lib/format";
+import { SectionJump } from "./SectionJump";
 
 /** Barra fixa com o seletor "Só chefes / Run inteira" e atalhos para as seções. */
 export function ScopeBar({
@@ -46,15 +47,7 @@ export function ScopeBar({
         </div>
       )}
       {fightTime != null && <span className="text-xs text-pedra">{fmtDuration(fightTime)} de luta analisados</span>}
-      <ul className="flex gap-1 overflow-x-auto text-sm sm:ml-auto">
-        {nav.map(([id, label]) => (
-          <li key={id}>
-            <a href={`#${id}`} className="block whitespace-nowrap rounded px-3 py-1.5 text-pedra transition hover:bg-aco hover:text-marfim">
-              {label}
-            </a>
-          </li>
-        ))}
-      </ul>
+      <SectionJump nav={nav} className="ml-auto" />
     </div>
   );
 }

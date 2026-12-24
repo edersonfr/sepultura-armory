@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getReportAnalysis, parseReportCode, type ReportAnalysis } from "@/lib/wcl-reports";
 import { ReportError, ReportHeader } from "@/components/analise/ReportHeader";
+import { SectionJump } from "@/components/analise/SectionJump";
 import { SectionTitle } from "@/components/SectionTitle";
 import {
   Composition,
@@ -54,17 +55,10 @@ export default async function RelatorioPage({ params }: PageProps) {
     <div className="space-y-10">
       <ReportHeader a={a} active="resumo" />
 
-      <nav aria-label="Seções do relatório" className="sticky top-[65px] z-30 -mx-4 overflow-x-auto border-y border-borda bg-onix/95 px-4 backdrop-blur sm:top-[74px]">
-          <ul className="flex gap-1 py-2 text-sm">
-            {NAV.map(([id, label]) => (
-              <li key={id}>
-                <a href={`#${id}`} className="block whitespace-nowrap rounded px-3 py-1.5 text-pedra transition hover:bg-aco hover:text-marfim">
-                  {label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+      <div className="sticky top-[65px] z-30 -mx-4 flex items-center border-y border-borda bg-onix/95 px-4 py-2 backdrop-blur sm:top-[74px]">
+        <span className="text-xs text-pedra sm:hidden">Seções</span>
+        <SectionJump nav={NAV} className="ml-auto sm:ml-0" />
+      </div>
 
       <section id="visao-geral" className="scroll-mt-36 space-y-4">
         <SectionTitle title="Visão geral" />

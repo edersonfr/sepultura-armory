@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import type { ReportAnalysis } from "@/lib/wcl-reports";
 import { fmtDateTime } from "@/lib/format";
+import { TabNav } from "./TabNav";
 
 const TABS = [
   { key: "resumo", label: "Resumo", path: "" },
@@ -39,23 +40,11 @@ export function ReportHeader({ a, active }: { a: ReportAnalysis; active: ReportT
           <ExternalLink className="h-3.5 w-3.5" />
         </a>
       </div>
-      <nav aria-label="Abas do relatório" className="flex gap-1 overflow-x-auto border-b border-borda">
-        {TABS.map((t) => {
-          const isActive = t.key === active;
-          return (
-            <Link
-              key={t.key}
-              href={`/analise/${a.code}${t.path}`}
-              aria-current={isActive ? "page" : undefined}
-              className={`-mb-px whitespace-nowrap border-b-2 px-4 py-2.5 text-sm font-semibold transition ${
-                isActive ? "border-sangue-vivo text-marfim" : "border-transparent text-pedra hover:text-marfim"
-              }`}
-            >
-              {t.label}
-            </Link>
-          );
-        })}
-      </nav>
+      <TabNav
+        items={TABS.map((t) => ({ key: t.key, href: `/analise/${a.code}${t.path}`, label: t.label }))}
+        active={active}
+        label="Abas do relatório"
+      />
     </header>
   );
 }
